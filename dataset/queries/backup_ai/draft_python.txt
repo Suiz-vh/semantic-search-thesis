@@ -1,0 +1,25 @@
+N: How do I define a function with default argument values in Python?
+N: What is the difference between a list and a tuple in Python?
+N: How can I read a text file line by line in Python?
+N: How do I handle an exception and still run cleanup code afterwards?
+N: How do I remove a file from the disk using Python?
+N: Why does changing a list inside a function also change it outside?
+N: How do I put variables inside a formatted string?
+N: How can I copy a list so that changes do not affect the original?
+N: How do I write unit tests for my Python code?
+N: How do I parse command line arguments in a script?
+K: python slicing strings
+K: dictionary comprehension
+K: virtual environment venv
+K: list sort key function
+K: logging levels configuration
+K: generator yield
+K: floating point rounding error
+K: unicode encoding errors
+P: My script crashes when it opens a file with accents, how do I tell it which character set to use?
+P: How do I make a loop that keeps asking until the user types something valid?
+P: Is there a way to let a function accept any number of arguments?
+P: How can I measure how long a piece of code takes to run?
+P: I want my program to report what it is doing without putting print everywhere
+P: Is there a way to step through my program line by line to find a bug?
+P: How do I stop two names from pointing to the same changeable object?

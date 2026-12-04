@@ -1,0 +1,50 @@
+ 1. [K] topik: Creating a branch
+    halaman: https://docs.github.com/en/get-started/using-github/hello-world
+ 2. [P] topik: Supported color models
+    halaman: https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
+ 3. [P] topik: Require status checks to pass before merging
+    halaman: https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/available-rules-for-rulesets
+ 4. [K] topik: Deleting a commit
+    halaman: https://github.com/progit/progit2/blob/a013e32/book/07-git-tools/sections/rewriting-history.asc
+ 5. [P] topik: Commit Guidelines
+    halaman: https://github.com/progit/progit2/blob/a013e32/book/05-distributed-git/sections/contributing.asc
+ 6. [K] topik: Experimenting with complex commands
+    halaman: https://docs.github.com/en/get-started/learning-to-code/getting-started-with-git
+ 7. [P] topik: Enforcing a User-Based ACL System
+    halaman: https://github.com/progit/progit2/blob/a013e32/book/08-customizing-git/sections/policy.asc
+ 8. [K] topik: Git Hooks
+    halaman: https://github.com/progit/progit2/blob/a013e32/book/08-customizing-git/sections/hooks.asc
+ 9. [N] topik: Git Objects
+    halaman: https://github.com/progit/progit2/blob/a013e32/book/10-git-internals/sections/objects.asc
+10. [K] topik: Global Behavior
+    halaman: https://github.com/progit/progit2/blob/a013e32/book/10-git-internals/sections/environment.asc
+11. [N] topik: Connecting merges to deployment
+    halaman: https://docs.github.com/en/pull-requests/concepts/deploying-code
+12. [N] topik: The Basic Rebase
+    halaman: https://github.com/progit/progit2/blob/a013e32/book/03-git-branching/sections/rebasing.asc
+13. [N] topik: External Merge and Diff Tools
+    halaman: https://github.com/progit/progit2/blob/a013e32/book/08-customizing-git/sections/config.asc
+14. [K] topik: Collaborating on the Pull Request
+    halaman: https://github.com/progit/progit2/blob/a013e32/book/06-github/sections/3-maintaining.asc
+15. [N] topik: The Cons
+    halaman: https://github.com/progit/progit2/blob/a013e32/book/04-git-server/sections/protocols.asc
+16. [K] topik: Listing Your Tags
+    halaman: https://github.com/progit/progit2/blob/a013e32/book/02-git-basics/sections/tagging.asc
+17. [P] topik: Setting Up
+    halaman: https://github.com/progit/progit2/blob/a013e32/book/09-git-and-other-scms/sections/client-p4.asc
+18. [N] topik: Adding Remote Repositories
+    halaman: https://github.com/progit/progit2/blob/a013e32/book/02-git-basics/sections/remotes.asc
+19. [N] topik: gh stack submit
+    halaman: https://docs.github.com/en/pull-requests/reference/stacked-prs-cli-commands
+20. [P] topik: Contributing to open source
+    halaman: https://docs.github.com/en/get-started/exploring-projects-on-github/contributing-to-open-source
+21. [N] topik: Undoing Merges
+    halaman: https://github.com/progit/progit2/blob/a013e32/book/07-git-tools/sections/advanced-merging.asc
+22. [N] topik: The Workflow
+    halaman: https://github.com/progit/progit2/blob/a013e32/book/07-git-tools/sections/reset.asc
+23. [K] topik: Recommended Workflow
+    halaman: https://github.com/progit/progit2/blob/a013e32/book/A-git-in-other-environments/sections/guis.asc
+24. [N] topik: Merge your pull request
+    halaman: https://docs.github.com/en/get-started/using-github/github-flow
+25. [P] topik: Lock branch
+    halaman: https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches

@@ -1,0 +1,1304 @@
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/About | 1 passage
+    - Attribution
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Changelog | 1 passage
+    - December 2024
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility | 1 passage
+    - Prerequisites
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility/Accessibility_troubleshooting | 1 passage
+    - The audio player
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility/CSS_and_JavaScript | 2 passage
+    - Correct semantics and user expectation
+    - Color and color contrast
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility/HTML | 1 passage
+    - Link to a non-HTML resource
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility/Multimedia | 1 passage
+    - Video text tracks
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility/Tooling | 1 passage
+    - Screen reader testing
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility/What_is_accessibility | 1 passage
+    - People with cognitive impairments
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Floats | 1 passage
+    - Floats
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Introduction | 1 passage
+    - Normal flow example
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Legacy_Layout_Methods | 1 passage
+    - Third-party grid systems
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Mobile-first_challenge | 1 passage
+    - Starting point
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Multiple-column_Layout | 1 passage
+    - Setting break-inside
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Positioning | 1 passage
+    - Relative positioning
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design | 2 passage
+    - Introducing responsive web design
+    - Using viewport units for responsive typography
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Supporting_Older_Browsers | 1 passage
+    - Feature support does not mean identical appearance
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Frameworks_libraries | 1 passage
+    - Introductory tutorials
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Frameworks_libraries/Introduction | 2 passage
+    - Another way to build UIs
+    - Tooling
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Frameworks_libraries/React_getting_started | 1 passage
+    - Application structure
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Frameworks_libraries/React_interactivity_events_state | 1 passage
+    - Handling form submission
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Frameworks_libraries/React_interactivity_filtering_conditional_rendering | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Frameworks_libraries/React_todo_list_beginning | 1 passage
+    - Pre-project housekeeping
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Arrays | 1 passage
+    - What is an array?
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Conditionals | 1 passage
+    - Implementing a basic calendar
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Debugging_JavaScript | 2 passage
+    - Recap on types of JavaScript error
+    - try...catch
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Events | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Functions | 3 passage
+    - Functions — reusable blocks of code
+    - Playing with scope
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/House_data_UI | 1 passage
+    - Completing the initializeForm() function
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/JSON | 1 passage
+    - No, really, what is JSON?
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Loops | 1 passage
+    - Filling in a guest list
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Math | 1 passage
+    - It's all numbers to me
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Object_basics | 1 passage
+    - Introducing constructors
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Strings | 1 passage
+    - Declaring strings
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Test_your_skills/Events | 1 passage
+    - Test your skills: Events
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Test_your_skills/Loops | 1 passage
+    - Loops 3
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Test_your_skills/Math | 1 passage
+    - Math 2
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Useful_string_methods | 2 passage
+    - Learning challenges
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Variables | 1 passage
+    - Arrays
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/What_is_JavaScript | 1 passage
+    - Internal JavaScript
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Advanced_text_features | 1 passage
+    - Who said that? Blockquote practice
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Basic_HTML_syntax | 3 passage
+    - Adding attributes to an element
+    - Whitespace in HTML
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Creating_links | 2 passage
+    - Linking with full URLs
+    - When to open links in a new tab
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/General_embedding_technologies | 1 passage
+    - The \ and \ elements
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/HTML_forms | 2 passage
+    - <input> elements
+    - An aside on accessibility
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/HTML_video_and_audio | 1 passage
+    - Contents of a media file
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Including_vector_graphics_in_HTML | 1 passage
+    - How to embed an SVG with an iframe
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Structuring_a_page_of_content | 1 passage
+    - Project brief
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Test_your_skills/Audio_and_video | 1 passage
+    - Audio and video 1
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Webpage_metadata | 1 passage
+    - Other types of metadata
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Advanced_styling_effects | 1 passage
+    - mix-blend-mode
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Basic_selectors | 1 passage
+    - Targeting classes on particular elements
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Box_model | 1 passage
+    - Using display: inline-block
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Cascade_layers | 5 passage
+    - Overview of cascade layers
+    - The @layer block at-rule for named and anonymous layers
+    - Precedence order of regular cascade layers
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Debugging_CSS | 2 passage
+    - Make a reduced test case of the problem
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Getting_started | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Images_media_forms | 1 passage
+    - Replaced elements in layout
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Styling_a_bio_page | 1 passage
+    - Box styles
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Test_your_skills/Sizing | 2 passage
+    - Sizing 1
+    - Sizing 2
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Values_and_units | 1 passage
+    - Color
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/What_is_CSS | 1 passage
+    - CSS syntax basics
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Text_styling/Fundamentals | 1 passage
+    - Font style, font weight, text transform, and text decoration
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Text_styling/Styling_lists | 1 passage
+    - Your turn: Styling a nested list
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Text_styling/Web_fonts | 1 passage
+    - Finding fonts
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Advanced_JavaScript_objects/Test_your_skills/Object-oriented_JavaScript | 1 passage
+    - OOJS 2
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Async_JS/Implementing_a_promise-based_API | 1 passage
+    - The Promise() constructor
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Async_JS/Introducing | 3 passage
+    - Introducing asynchronous JavaScript
+    - Synchronous programming
+    - The trouble with long-running synchronous functions
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Async_JS/Sequencing_animations | 1 passage
+    - Challenge: Sequencing animations
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Client-side_APIs/Client-side_storage | 2 passage
+    - The data persists!
+    - Database initial setup
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Client-side_APIs/Drawing_graphics | 1 passage
+    - Simple rectangles
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Client-side_APIs/Introduction | 2 passage
+    - They are based on objects
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Client-side_APIs/Third_party_APIs | 1 passage
+    - YouTube example
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Client-side_APIs/Video_and_audio_APIs | 1 passage
+    - Fixing play and pause
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Client-side_tools/Deployment | 1 passage
+    - The build process
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Client-side_tools/Introducing_complete_toolchain | 3 passage
+    - Introducing a complete toolchain
+    - Code linting tools
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Client-side_tools/Overview | 1 passage
+    - Deployment tools
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Client-side_tools/Package_management | 2 passage
+    - What exactly is a package manager?
+    - Setting up the app as an npm package
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms | 2 passage
+    - Web forms
+    - Prerequisites
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Advanced_form_styling | 1 passage
+    - Advanced form styling
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Basic_native_form_controls | 2 passage
+    - Basic native form controls
+    - Radio button
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Customizable_select | 1 passage
+    - Positioning the picker using anchor positioning
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Customizable_select_listboxes | 1 passage
+    - Horizontal listbox
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Form_validation | 1 passage
+    - Validating against a regular expression
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Other_form_controls | 1 passage
+    - Other form controls
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Styling_web_forms | 2 passage
+    - Having internals can't be styled in CSS alone
+    - Overall layout
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/UI_pseudo-classes | 1 passage
+    - More pseudo-classes
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Performance/Best_practices | 1 passage
+    - Web Fonts
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Performance/CSS | 2 passage
+    - Font loading
+    - Optimizing styling recalculation with CSS containment
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Performance/HTML | 3 passage
+    - To optimize or not to optimize
+    - Handling embedded content
+    - Handling JavaScript loading
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Performance/Measuring_performance | 1 passage
+    - Performance monitor tools
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Performance/Multimedia | 3 passage
+    - Loading strategy
+    - The most optimal format
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Performance/Perceived_performance | 2 passage
+    - Perceived performance
+    - Minimize initial load
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Performance/business_case_for_performance | 1 passage
+    - Key Performance Indicators
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/Apache_Configuration_htaccess | 2 passage
+    - Cross-origin images
+    - Mod_rewrite and the RewriteEngine directives
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/Django/Authentication | 2 passage
+    - Models
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/Django/Deployment | 3 passage
+    - Why PythonAnywhere?
+    - How does Railway work?
+    - Provision and connect a Postgres SQL database
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/Django/Forms | 2 passage
+    - Templates
+    - Testing the page
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/Django/Home_page | 2 passage
+    - Referencing static files in templates
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/Django/Models | 2 passage
+    - Common field arguments
+    - Searching for records
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/Django/Sessions | 1 passage
+    - What are sessions?
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/Django/Testing | 1 passage
+    - Other recommended test tools
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/Django/development_environment | 3 passage
+    - Setting up a Django development environment
+    - Which database?
+    - Installing Python 3
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/Django/django_assessment_blog | 1 passage
+    - Blog detail page
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/Django/skeleton_website | 1 passage
+    - Other project settings
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/Django/web_application_security | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/Express_Nodejs/Displaying_data/BookInstance_list_page | 1 passage
+    - Formatting the dates
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/Express_Nodejs/Introduction | 1 passage
+    - What does Express code look like?
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/Express_Nodejs/deployment | 2 passage
+    - Use Helmet to protect against well known vulnerabilities
+    - Deploy on Railway from GitHub
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/Express_Nodejs/mongoose | 2 passage
+    - Working with related documents — population
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/Express_Nodejs/routes | 1 passage
+    - Author controller
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/Express_Nodejs/skeleton_website | 1 passage
+    - Routes
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/First_steps/Web_frameworks | 1 passage
+    - How to select a web framework
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/First_steps/Website_security | 1 passage
+    - What is website security?
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Testing/Automated_testing | 1 passage
+    - Setting up Node and npm
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Testing/Feature_detection | 1 passage
+    - @supports
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Testing/HTML_and_CSS | 1 passage
+    - Browser developer tools
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Testing/Introduction | 3 passage
+    - Workflows for cross-browser testing
+    - Initial planning
+    - Fixes/iteration
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Testing/Your_own_automation_environment | 1 passage
+    - Selenium
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Environment_setup/Browsing_the_web | 3 passage
+    - The difference between web page, website, web server, and search engine
+    - Web page
+    - How the web works: the basics
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Environment_setup/Command_line | 1 passage
+    - Navigation on the command line
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Environment_setup/Dealing_with_files | 1 passage
+    - Creating a folder
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Environment_setup/Installing_software | 1 passage
+    - Installing basic software
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Soft_skills | 1 passage
+    - Tutorials
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Soft_skills/Finding_a_job | 1 passage
+    - Create a LinkedIn profile
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Soft_skills/Research_and_learning | 1 passage
+    - Build a network of contacts
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Soft_skills/Workflows_and_processes | 1 passage
+    - Typical technology combinations
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_browsers_load_websites | 2 passage
+    - Web page rendering
+    - Handling JavaScript
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works | 2 passage
+    - The other parts of the toolbox
+    - So what happens, exactly?
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/The_web_standards_model | 2 passage
+    - Standards bodies and processes
+    - Web best practices
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website/Adding_interactivity | 1 passage
+    - Adding a personalized welcome message
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website/Publishing_your_website | 1 passage
+    - Rsync
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Design_and_accessibility/Common_web_layouts | 1 passage
+    - A much trickier layout
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Solve_CSS_problems/CSS_FAQ | 1 passage
+    - How do I derive one style from another?
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics | 1 passage
+    - Web mechanics
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/File_browser_bugs | 1 passage
+    - Testing your code
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_URL | 2 passage
+    - Authority
+    - Semantic URLs
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_web_server | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS | 1 passage
+    - Guides
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Anchor_positioning/Using | 1 passage
+    - anchor-size() position and margin example
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Animations/Using | 1 passage
+    - Animating display and content-visibility
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Backgrounds_and_borders/Scaling_SVG_backgrounds | 1 passage
+    - Specifying fixed lengths for both dimensions
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Borders_and_box_decorations | 1 passage
+    - Properties
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Borders_and_box_decorations/Border_shape_nav_menu | 1 passage
+    - Handling the border shape
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Box_sizing | 1 passage
+    - CSS box sizing
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Box_sizing/Aspect_ratios | 2 passage
+    - Understanding and setting aspect ratios
+    - Fitting replaced elements within their containers
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/CSSOM_view/Viewport_concepts | 1 passage
+    - Viewport sizes are mutable
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Introduction | 1 passage
+    - Author stylesheets
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Specificity | 2 passage
+    - Three-column comparison
+    - Method 2
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascading_variables/Using_custom_properties | 1 passage
+    - Defining fallbacks in the var() function
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Colors/Applying_color | 1 passage
+    - Borders
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Colors/Color_values | 1 passage
+    - LCH and OkLCh: CIELAB and Oklab color spaces
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Colors/Using_relative_colors | 1 passage
+    - Syntax flexibility
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Conditional_rules/Using_feature_queries | 1 passage
+    - Limitations of feature queries
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Containment/Container_size_and_style_queries | 1 passage
+    - Custom property with a value
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Counter_styles/Using_counters | 2 passage
+    - Displaying a counter
+    - Comparing counter() and counters()
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Custom_functions_and_mixins/Using_custom_functions | 1 passage
+    - Including complex logic
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Display/Flow_layout_and_overflow | 1 passage
+    - What is overflow?
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Environment_variables/Using | 2 passage
+    - Use cases
+    - Browser-defined environment variables
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Flexible_box_layout/Basic_concepts | 1 passage
+    - justify-content
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Flexible_box_layout/Controlling_flex_item_ratios | 1 passage
+    - What determines the base size of an item?
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Flexible_box_layout/Ordering_items | 1 passage
+    - Reverse the display of the items
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Flexible_box_layout/Relationship_with_other_layout_methods | 2 passage
+    - The box alignment module
+    - Flexbox and grid layout
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Flexible_box_layout/Use_cases | 1 passage
+    - Conclusion
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Fonts | 1 passage
+    - CSS fonts
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Fonts/OpenType_fonts | 1 passage
+    - Alternates
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Fonts/Variable_fonts | 4 passage
+    - Variable fonts
+    - Introducing the 'variation axis'
+    - Optical size
+    - Sample pages
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout/Auto-placement | 1 passage
+    - Filling in the gaps
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout/Basic_concepts | 2 passage
+    - Track sizing and minmax
+    - Nesting grids
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout/Common_grid_layouts | 1 passage
+    - A responsive layout with 1 to 3 fluid columns using grid-template-areas
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout/Grid_template_areas | 1 passage
+    - Redefining the grid using media queries
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout/Line-based_placement | 2 passage
+    - Positioning items by line number
+    - Counting backwards
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout/Relationship_with_other_layout_methods | 2 passage
+    - Box alignment
+    - A grid container as containing block
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout/Subgrid | 1 passage
+    - The gap properties and subgrid
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Images/Using_object-view-box | 4 passage
+    - object-view-box versus object-fit
+    - Zooming in and out
+    - CSS
+    - Panning an image
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Lists | 1 passage
+    - CSS lists and counters
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Logical_properties_and_values | 1 passage
+    - CSS logical properties and values
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Masking/Clipping | 1 passage
+    - Clipping to basic shapes
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Masking/Mask_properties | 4 passage
+    - CSS mask properties
+    - Mask types: alpha and luminance
+    - The mask-size property
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Multicol_layout/Styling_columns | 1 passage
+    - Styling columns
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Nesting/Using | 1 passage
+    - Child selectors
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Overflow/Carousels | 2 passage
+    - Carousel layout with flexbox
+    - Responsive carousel: multiple items per page
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Properties_and_values_API | 1 passage
+    - Properties and values API in action
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Scoping | 1 passage
+    - CSS scoping
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Scroll-driven_animations/Timeline_insets | 1 passage
+    - Setting insets using percentages
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Scroll-driven_animations/Timeline_range_names | 1 passage
+    - Contain
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Scroll_snap/Basic_concepts | 1 passage
+    - Using scroll-snap-stop
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Scroll_snap/Using_scroll_snap_events | 2 passage
+    - The SnapEvent event object
+    - JavaScript
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Selectors/Privacy_and_:visited | 1 passage
+    - Limits to visited link styles
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Selectors/Selectors_and_combinators | 1 passage
+    - Basic selectors
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Shapes | 1 passage
+    - See also
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Shapes/From_box_values | 1 passage
+    - border-box
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Shapes/Overview | 1 passage
+    - Basic shapes
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Shapes/Using_shape-outside | 2 passage
+    - inset()
+    - circle()
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Syntax/At-rules | 1 passage
+    - Block at-rules
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Syntax/Introduction | 1 passage
+    - CSS declaration blocks
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Transforms | 1 passage
+    - CSS transforms in action
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Transforms/Using | 1 passage
+    - Using CSS transforms
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Values_and_units/Using_typed_arithmetic | 1 passage
+    - Why is the behavioral update useful?
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Values_and_units/Value_definition_syntax | 2 passage
+    - Brackets
+    - Curly braces ({ })
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Viewport | 1 passage
+    - CSS viewport
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Writing_modes/Vertical_controls | 2 passage
+    - General technique
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Writing_modes/Writing_mode_systems | 1 passage
+    - Writing system modes
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/How_to/Layout_cookbook/Column_layouts | 1 passage
+    - Requirements
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/How_to/Layout_cookbook/Contribute_a_recipe | 1 passage
+    - 2. Create a live example
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/How_to/Layout_cookbook/Contribute_a_recipe/Cookbook_template | 1 passage
+    - Choices made
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@charset | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@counter-style/range | 1 passage
+    - Understanding auto
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@custom-media | 1 passage
+    - Values
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@font-face/font-feature-settings | 1 passage
+    - font-feature-settings CSS at-rule descriptor
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@font-face/font-stretch | 1 passage
+    - Values
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@font-face/font-width | 1 passage
+    - font-width CSS at-rule descriptor
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@font-face/src | 2 passage
+    - Values
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@font-palette-values/font-family | 1 passage
+    - Using the same palette identifier for multiple font-families
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@function | 1 passage
+    - Including custom properties inside functions
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@keyframes | 1 passage
+    - Resolving duplicates
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/-webkit-animation | 1 passage
+    - -webkit-animation CSS media feature
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/forced-colors | 1 passage
+    - Values
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/scripting | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/shape | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@namespace | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@position-try | 1 passage
+    - Result
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@supports | 1 passage
+    - named-feature()
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/align-content | 1 passage
+    - Values
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/align-self | 1 passage
+    - Values
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/all | 2 passage
+    - A. No all property
+    - B. all: initial
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/anchor-name | 1 passage
+    - CSS
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/anchor-scope | 2 passage
+    - Result
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/animation-fill-mode | 1 passage
+    - Values
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/background-position | 2 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/background-position-y | 1 passage
+    - background-position-y CSS property
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/background-repeat-y | 1 passage
+    - Values
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/border-block-end-width | 1 passage
+    - border-block-end-width CSS property
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/border-inline-start-width | 1 passage
+    - border-inline-start-width CSS property
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/border-width | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/bottom | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/box-direction | 1 passage
+    - box-direction CSS property
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/box-pack | 1 passage
+    - box-pack CSS property
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/box-shadow | 1 passage
+    - Values
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/column-count | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/column-rule-inset-cap-start | 1 passage
+    - Understanding cap start
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/column-rule-inset-junction | 1 passage
+    - Values
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/column-rule-style | 1 passage
+    - Repeated line styles
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/contain-intrinsic-size | 1 passage
+    - Result
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/content-visibility | 1 passage
+    - Values
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/counter-reset | 1 passage
+    - Default initial values
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/d | 1 passage
+    - d CSS property
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/direction | 1 passage
+    - Values
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/field-sizing | 1 passage
+    - HTML
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/flex-direction | 1 passage
+    - Values
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-variant-alternates | 1 passage
+    - Values
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-variant-position | 1 passage
+    - font-variant-position CSS property
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-weight | 1 passage
+    - Values
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/forced-color-adjust | 1 passage
+    - Usage notes
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/gap | 1 passage
+    - In grid layouts
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/grid-auto-columns | 2 passage
+    - grid-auto-columns CSS property
+    - Values
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/grid-column-start | 1 passage
+    - Values
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/initial-letter | 1 passage
+    - Values
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/inline-size | 1 passage
+    - inline-size CSS property
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/justify-self | 1 passage
+    - Basic demonstration
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/lighting-color | 1 passage
+    - HTML
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/line-height | 1 passage
+    - Values
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/mask-border | 1 passage
+    - Setting a bitmap-based mask border
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/mask-image | 2 passage
+    - Results
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/mask-position | 2 passage
+    - Two-value syntax
+    - Four-value syntax
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/object-view-box | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/offset-position | 1 passage
+    - Result
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/outline-width | 1 passage
+    - outline-width CSS property
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/overflow | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/overflow-y | 1 passage
+    - overflow-y CSS property
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/overlay | 1 passage
+    - overlay CSS property
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/page-break-before | 1 passage
+    - page-break-before CSS property
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/place-items | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/pointer-events | 1 passage
+    - SVG only (experimental for HTML)
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/position-try-order | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/quotes | 3 passage
+    - quotes CSS property
+    - Result
+    - Text as quotes and empty quotes
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/right | 1 passage
+    - Values
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/row-rule-break | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/row-rule-color | 1 passage
+    - Repeated line colors
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/row-rule-inset-cap-end | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/row-rule-inset-junction-start | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/row-rule-width | 1 passage
+    - Values
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/ruby-overhang | 1 passage
+    - Results
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/rule-break | 1 passage
+    - Flex containers
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/rule-color | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/scale | 1 passage
+    - Values
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/scroll-padding-block-end | 1 passage
+    - scroll-padding-block-end CSS property
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/scroll-snap-align | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/scroll-snap-type | 1 passage
+    - Values
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/scroll-timeline-name | 2 passage
+    - CSS
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/scrollbar-gutter | 1 passage
+    - Example 3
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/shape-image-threshold | 1 passage
+    - Values
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/stroke-linejoin | 1 passage
+    - Values
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-align-last | 1 passage
+    - Values
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-decoration-line | 1 passage
+    - Errors example
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-emphasis-position | 1 passage
+    - Values
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-fit | 1 passage
+    - Result
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-spacing-trim | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/timeline-trigger-activation-range | 3 passage
+    - Explicit and default values for timeline-trigger-activation-range
+    - Specifying multiple ranges
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/timeline-trigger-activation-range-end | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/timeline-trigger-active-range | 1 passage
+    - Specifying multiple ranges
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/transform | 1 passage
+    - Result
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/trigger-scope | 2 passage
+    - CSS
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/view-transition-name | 1 passage
+    - view-transition-name CSS property
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/view-transition-scope | 1 passage
+    - JavaScript
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/writing-mode | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/x | 1 passage
+    - x CSS property
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors | 1 passage
+    - CSS selectors
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/::column | 1 passage
+    - Result
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/::grammar-error | 1 passage
+    - ::grammar-error CSS pseudo-element
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/::marker | 1 passage
+    - Allowable properties
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/::picker-icon | 1 passage
+    - ::picker-icon CSS pseudo-element
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/::placeholder | 1 passage
+    - Contrast Ratio
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/::scroll-marker | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:focus | 1 passage
+    - :focus CSS pseudo-class
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:xr-overlay | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/Nesting_selector | 1 passage
+    - & nesting selector
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/Data_types | 1 passage
+    - Quantities
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/absolute-size | 2 passage
+    - Values
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/alpha-value | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/anchor | 2 passage
+    - Compatibility of inset properties and <anchor-side> values
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/anchor-size | 1 passage
+    - anchor-size() CSS function
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/animation-action | 2 passage
+    - Untitled
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/atan2 | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/basic-shape | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/basic-shape/path | 1 passage
+    - path() CSS function
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/basic-shape/shape | 1 passage
+    - Using shape() to define the visible part of an element
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/calc | 1 passage
+    - CSS typed arithmetic
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/color_value/color-mix | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/color_value/contrast-color | 1 passage
+    - contrast-color() CSS function
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/color_value/hwb | 3 passage
+    - Relative value syntax
+    - Defining relative color output channel components
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/color_value/lch | 1 passage
+    - Values
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/color_value/oklab | 1 passage
+    - Defining relative color output channel components
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/display-outside | 2 passage
+    - <display-outside> CSS type
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/env | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/fit-content | 1 passage
+    - fit-content CSS keyword
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/gradient/radial-gradient | 1 passage
+    - Interpolating with hue
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/gradient/repeating-radial-gradient | 1 passage
+    - repeating-radial-gradient() CSS function
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/image/image | 1 passage
+    - image() CSS function
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/max | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/position-area_value | 1 passage
+    - <position-area> CSS type
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/random | 1 passage
+    - Automatic behavior
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/revert | 1 passage
+    - revert CSS keyword
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/revert-layer | 1 passage
+    - Default cascade layer behavior
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/sign | 1 passage
+    - sign() CSS function
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/string | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/superellipse | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/time | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Webkit_extensions | 1 passage
+    - -webkit-prefixed property values
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Constraint_validation | 1 passage
+    - Controlling the text of constraint violation
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Responsive_images | 2 passage
+    - Using responsive images in HTML
+    - Resolution switching: Different sizes
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/How_to/Author_fast-loading_HTML_pages | 1 passage
+    - Minimize the number of files
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/How_to/Define_terms_with_HTML | 1 passage
+    - Improving the visual output
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/How_to/Use_data_attributes | 1 passage
+    - Issues
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes | 1 passage
+    - Attribute list
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/autocomplete | 2 passage
+    - autocomplete HTML attribute
+    - Avoid disabling autocomplete
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/dirname | 1 passage
+    - dirname HTML attribute
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/multiple | 1 passage
+    - file input
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/rel | 2 passage
+    - Value
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/rel/preload | 2 passage
+    - The basics
+    - Including media
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/rel/prerender | 1 passage
+    - rel="prerender" HTML attribute value
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/Heading_Elements | 1 passage
+    - <h1>–<h6> HTML section heading elements
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/a | 5 passage
+    - Attributes
+    - onclick events
+    - Proximity
+    - Using the download attribute to save a \ as a PNG
+    - Security and privacy
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/article | 1 passage
+    - <article> HTML article contents element
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/big | 1 passage
+    - <big> HTML bigger text element
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/colgroup | 1 passage
+    - See also
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/details | 1 passage
+    - Events
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dialog | 2 passage
+    - Accessibility
+    - Result
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dir | 1 passage
+    - <dir> HTML directory element
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/em | 1 passage
+    - \ vs. \
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/fencedframe | 1 passage
+    - Permissions policies available to fenced frames
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/figcaption | 1 passage
+    - Technical summary
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/hr | 1 passage
+    - Usage notes
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/iframe | 1 passage
+    - Embedding PDFs
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/img | 2 passage
+    - Attributes
+    - Deprecated attributes
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input | 3 passage
+    - Attributes
+    - Individual attributes
+    - Labels
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/color | 1 passage
+    - Value
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/date | 1 passage
+    - Setting maximum and minimum dates
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/image | 1 passage
+    - alt
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/month | 1 passage
+    - Value
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/number | 1 passage
+    - min
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/password | 1 passage
+    - Additional attributes
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/radio | 2 passage
+    - Defining a radio group
+    - Additional attributes
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/search | 1 passage
+    - Search form labels and accessibility
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/url | 2 passage
+    - Value
+    - Basic validation
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/week | 2 passage
+    - max
+    - step
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/link | 1 passage
+    - Technical summary
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/meta/name/viewport | 1 passage
+    - Viewport width and screen width
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/meter | 1 passage
+    - Attributes
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/nav | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/output | 1 passage
+    - Accessibility
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/picture | 1 passage
+    - Technical summary
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/script/type/speculationrules | 2 passage
+    - Speculation rules JSON representation
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/search | 2 passage
+    - <search> HTML generic search element
+    - Header search form
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/small | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/source | 1 passage
+    - <source> HTML media or image source element
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/summary | 1 passage
+    - Usage notes
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/th | 2 passage
+    - HTML
+    - See also
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/thead | 1 passage
+    - Deprecated attributes
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/track | 1 passage
+    - Attributes
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/u | 1 passage
+    - CSS
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/ul | 2 passage
+    - Technical summary
+    - See also
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/video | 1 passage
+    - Usage notes
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/autocorrect | 1 passage
+    - Value
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/dir | 1 passage
+    - Usage notes
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/enterkeyhint | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/is | 1 passage
+    - is HTML global attribute
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/itemprop | 1 passage
+    - Value
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/popover | 1 passage
+    - CSS
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS | 2 passage
+    - Preflighted requests and redirects
+    - Access-Control-Request-Headers
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS/Errors/CORSMultipleAllowOriginNotAllowed | 1 passage
+    - What went wrong?
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP | 3 passage
+    - Fetch directives
+    - Nonces
+    - Injection sinks and sanitization
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching | 1 passage
+    - Common caching patterns
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Compression_dictionary_transport | 1 passage
+    - Compression dictionaries
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Conditional_requests | 2 passage
+    - Cache update
+    - Dealing with the first upload of a resource
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Connection_management_in_HTTP_1.x | 1 passage
+    - Short-lived connections
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Content_negotiation | 2 passage
+    - Content negotiation
+    - The Accept-Language header
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies | 1 passage
+    - Data storage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Evolution_of_HTTP | 1 passage
+    - Post-HTTP/2 evolution
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/MIME_types | 1 passage
+    - multipart/form-data
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Messages | 1 passage
+    - Request targets
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Permissions_Policy | 2 passage
+    - Embedded frame syntax
+    - Inheritance of policies for embedded content
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Protocol_upgrade_mechanism | 2 passage
+    - Protocol upgrade mechanism
+    - Upgrading HTTP/1.1 Connections
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Proxy_servers_and_tunneling | 1 passage
+    - Forwarding client information through proxies
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Proxy_servers_and_tunneling/Proxy_Auto-Configuration_PAC_file | 2 passage
+    - Setting a proxy for a specific protocol
+    - History and implementation
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Range_requests | 1 passage
+    - HTTP range requests
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Redirections | 1 passage
+    - Keeping links alive
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Session | 1 passage
+    - Request methods
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/User-agent_reduction | 1 passage
+    - User-Agent reduction
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers | 1 passage
+    - Security
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Accept | 1 passage
+    - Directives
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Disposition | 1 passage
+    - Content-Disposition header
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Encoding | 1 passage
+    - Content-Encoding header
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Security-Policy | 1 passage
+    - Report but don't enforce violations when testing
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Security-Policy/report-uri | 1 passage
+    - Content-Security-Policy: report-uri directive
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cross-Origin-Embedder-Policy | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cross-Origin-Opener-Policy | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Integrity-Policy-Report-Only | 1 passage
+    - Integrity-Policy-Report-Only header
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Origin-Agent-Cluster | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Permissions-Policy | 2 passage
+    - Directives
+    - Reporting violations
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Permissions-Policy-Report-Only | 1 passage
+    - Permissions-Policy-Report-Only header
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Permissions-Policy/cross-origin-isolated | 1 passage
+    - Permissions-Policy: cross-origin-isolated directive
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Permissions-Policy/display-capture | 1 passage
+    - Permissions-Policy: display-capture directive
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Permissions-Policy/gamepad | 1 passage
+    - Permissions-Policy: gamepad directive
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Priority | 1 passage
+    - Priority header
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Save-Data | 1 passage
+    - See also
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Sec-CH-UA | 2 passage
+    - Different Sec-CH-UA brands
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Sec-Fetch-Storage-Access | 1 passage
+    - Sec-Fetch-Storage-Access header
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Login | 1 passage
+    - Set-Login header
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Upgrade | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Use-As-Dictionary | 1 passage
+    - Directives
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/User-Agent/Firefox | 1 passage
+    - General form
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Via | 1 passage
+    - Directives
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/WWW-Authenticate | 1 passage
+    - Basic authentication
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/X-Content-Type-Options | 1 passage
+    - X-Content-Type-Options header
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Methods/QUERY | 1 passage
+    - Caching
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status | 1 passage
+    - HTTP response status codes
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/101 | 1 passage
+    - Switching protocols to WebSockets
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/451 | 1 passage
+    - 451 Unavailable For Legal Reasons
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/502 | 1 passage
+    - 502 Bad Gateway
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/510 | 1 passage
+    - Extension not supported
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Agent_communication_and_coordination | 3 passage
+    - Sending messages by copying or transferring
+    - Waiting and notifying
+    - Locks and mutexes
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Closures | 1 passage
+    - Emulating private methods with closures
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Control_flow_and_error_handling | 2 passage
+    - Falsy values
+    - try...catch statement
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Data_structures | 1 passage
+    - Primitive coercion
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Equality_comparisons_and_sameness | 1 passage
+    - Equality comparisons and sameness
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Expressions_and_operators | 1 passage
+    - Expressions and operators
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions | 1 passage
+    - Closures
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types | 4 passage
+    - Constants
+    - Extra commas in array literals
+    - Floating-point literals
+    - Object literals
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Indexed_collections | 2 passage
+    - Creating an array
+    - Array methods
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Inheritance_and_the_prototype_chain | 1 passage
+    - With constructor functions
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Internationalization | 4 passage
+    - Locale information
+    - Figuring out the locale
+    - Relative time formatting
+    - Segmentation
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Introduction | 1 passage
+    - JavaScript and Java
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Keyed_collections | 1 passage
+    - Object and Map compared
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Language_overview | 2 passage
+    - Strings
+    - Functions
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules | 1 passage
+    - Dynamic module loading
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules/Module_graph | 1 passage
+    - Errors from loading
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules/Modules_across_platforms | 2 passage
+    - Packages
+    - Transpilers
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules/Modules_on_the_web | 3 passage
+    - Prefix matching
+    - The scopes object
+    - Module caching
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Numbers_and_strings | 1 passage
+    - Octal numbers
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions | 1 passage
+    - Escaping
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Representing_dates_times | 3 passage
+    - Zoned date-times
+    - Understanding the time zone
+    - Plain date-times, dates, and times
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Representing_dates_times/Cookbook | 3 passage
+    - Zoned instant from instant and time zone
+    - Flight arrival/departure/duration
+    - Nth weekday of the month
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Resource_management | 1 passage
+    - The using and await using declarations
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_classes | 2 passage
+    - Constructing a class
+    - Extends and inheritance
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises | 3 passage
+    - Promise rejection events
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes/Static_initialization_blocks | 1 passage
+    - Using this and super
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes/static | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Deprecated_and_obsolete_features | 2 passage
+    - RegExp
+    - Statements
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Errors/Bad_continue | 1 passage
+    - What went wrong?
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Errors/Bad_regexp_flag | 2 passage
+    - SyntaxError: invalid regular expression flag "x
+    - What went wrong?
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Errors/Duplicate_proto | 1 passage
+    - What went wrong?
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Errors/Hash_outside_class | 1 passage
+    - SyntaxError: Unexpected '#' used outside of class body
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Errors/Label_not_found | 1 passage
+    - What went wrong?
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Errors/Regex_invalid_range_in_character_class | 1 passage
+    - What went wrong?
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Execution_model | 1 passage
+    - Stack and execution contexts
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Default_parameters | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/AggregateError | 1 passage
+    - AggregateError
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array | 1 passage
+    - Instance methods
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/Symbol.iterator | 1 passage
+    - Handling strings and string arrays with the same function
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/concat | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/from | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join | 2 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice | 1 passage
+    - Array.prototype.slice()
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort | 1 passage
+    - Calling sort() on non-array objects
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/ArrayBuffer/maxByteLength | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/AsyncGenerator/throw | 1 passage
+    - Return value
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Atomics/wait | 1 passage
+    - Atomics.wait()
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Atomics/waitAsync | 1 passage
+    - Return value
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/BigInt/toLocaleString | 1 passage
+    - Return value
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/DataView | 1 passage
+    - Instance methods
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/DataView/setInt32 | 1 passage
+    - DataView.prototype.setInt32()
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/Date | 1 passage
+    - Individual date and time component values
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/getFullYear | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/getTimezoneOffset | 1 passage
+    - Return value
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/getUTCMilliseconds | 1 passage
+    - Return value
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/setHours | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/setMilliseconds | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/setMinutes | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toJSON | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/DisposableStack | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error/captureStackTrace | 1 passage
+    - Using Error.captureStackTrace()
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Float16Array | 1 passage
+    - Instance properties
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/Function | 1 passage
+    - Security considerations
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Generator | 1 passage
+    - Constructor
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl | 1 passage
+    - Locale identification and negotiation
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DisplayNames/of | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DurationFormat/DurationFormat | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DurationFormat/resolvedOptions | 1 passage
+    - Return value
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Locale | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Locale/hourCycle | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/PluralRules/PluralRules | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/RelativeTimeFormat/formatToParts | 1 passage
+    - Return value
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Segmenter/resolvedOptions | 1 passage
+    - Return value
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Segmenter/supportedLocalesOf | 1 passage
+    - Using supportedLocalesOf()
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/supportedValuesOf | 1 passage
+    - Supported currency identifiers
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Iterator/concat | 2 passage
+    - Combining maps
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Iterator/find | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Iterator/zip | 1 passage
+    - Return value
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/isRawJSON | 1 passage
+    - Using JSON.isRawJSON()
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/rawJSON | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map | 2 passage
+    - Objects vs. Maps
+    - Static methods
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/SQRT2 | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/clz32 | 1 passage
+    - Implementing Count Leading Ones and beyond
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/exp | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/MIN_VALUE | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/toPrecision | 1 passage
+    - Return value
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/toString | 1 passage
+    - Converting radix of number strings
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/__defineSetter__ | 1 passage
+    - Defining a setter property in standard ways
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/__lookupGetter__ | 1 passage
+    - Looking up a property's getter in the standard way
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/create | 1 passage
+    - Classical inheritance with Object.create()
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/defineProperties | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/defineProperty | 1 passage
+    - Inheritance of properties
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/freeze | 1 passage
+    - Deep freezing
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/groupBy | 1 passage
+    - Object.groupBy()
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/isPrototypeOf | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise | 1 passage
+    - Chained Promises
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/Promise | 1 passage
+    - The resolve function
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/Symbol.species | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/allKeyed | 1 passage
+    - Return value
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/race | 1 passage
+    - Return value
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Proxy/Proxy | 1 passage
+    - Handler functions
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RangeError | 1 passage
+    - Instance properties
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Reflect | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Reflect/apply | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Reflect/construct | 1 passage
+    - Reflect.construct() vs. Object.create()
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp/input | 1 passage
+    - RegExp.input ($_)
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set | 1 passage
+    - Set-like browser APIs
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set/intersection | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/SharedArrayBuffer | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/at | 1 passage
+    - String.prototype.at()
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/codePointAt | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/lastIndexOf | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/match | 1 passage
+    - Using match()
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/replaceAll | 1 passage
+    - String.prototype.replaceAll()
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/substring | 1 passage
+    - Replacing a substring within a string
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol | 1 passage
+    - Symbol
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Temporal | 1 passage
+    - Representable dates
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Temporal/Duration/compare | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Temporal/Duration/toLocaleString | 1 passage
+    - Return value
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Temporal/Duration/total | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Temporal/PlainDate/dayOfYear | 1 passage
+    - Changing dayOfYear
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Temporal/PlainDate/until | 1 passage
+    - Temporal.PlainDate.prototype.until()
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Temporal/PlainDate/with | 1 passage
+    - Exceptions
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Temporal/PlainDateTime/inLeapYear | 1 passage
+    - Temporal.PlainDateTime.prototype.inLeapYear
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Temporal/PlainDateTime/with | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Temporal/PlainMonthDay | 1 passage
+    - RFC 9557 format
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Temporal/PlainMonthDay/toPlainDate | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Temporal/PlainMonthDay/valueOf | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Temporal/PlainTime/PlainTime | 2 passage
+    - Temporal.PlainTime() constructor
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Temporal/PlainTime/toLocaleString | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Temporal/PlainYearMonth/from | 2 passage
+    - Return value
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Temporal/ZonedDateTime | 2 passage
+    - Offset ambiguity
+    - Instance methods
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Temporal/ZonedDateTime/calendarId | 1 passage
+    - Temporal.ZonedDateTime.prototype.calendarId
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Temporal/ZonedDateTime/since | 1 passage
+    - Temporal.ZonedDateTime.prototype.since()
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Temporal/ZonedDateTime/toPlainTime | 1 passage
+    - Temporal.ZonedDateTime.prototype.toPlainTime()
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Temporal/ZonedDateTime/withTimeZone | 1 passage
+    - Temporal.ZonedDateTime.prototype.withTimeZone()
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Temporal/ZonedDateTime/yearOfWeek | 1 passage
+    - Temporal.ZonedDateTime.prototype.yearOfWeek
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/TypedArray | 1 passage
+    - TypedArray
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/TypedArray/copyWithin | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/TypedArray/every | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/TypedArray/findIndex | 1 passage
+    - Find the index of the first prime number in a typed array
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/TypedArray/findLast | 1 passage
+    - Find the last prime number in a typed array
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/TypedArray/of | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/TypedArray/reduceRight | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Uint8Array/fromBase64 | 2 passage
+    - Decoding a base64 string
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Uint8Array/fromHex | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WeakMap/getOrInsertComputed | 1 passage
+    - Caching
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval | 1 passage
+    - Using JSON
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/parseInt | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols | 1 passage
+    - The async iterator and async iterable protocols
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Lexical_grammar | 1 passage
+    - Regular expression literals
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Magic_comments | 1 passage
+    - Legacy conditional compilation
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Addition_assignment | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring | 1 passage
+    - Setting a function parameter's default value
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Greater_than_or_equal | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing_assignment | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Operator_precedence | 1 passage
+    - Precedence and associativity
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Optional_chaining | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Strict_equality | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Unsigned_right_shift | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/await | 2 passage
+    - Control flow effects of await
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/import.meta | 1 passage
+    - Resolving a file relative to the current one
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/new | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this | 3 passage
+    - Global context
+    - this and object conversion
+    - this in DOM event handlers
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/yield | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Regular_expressions/Buffer_boundary_assertion | 1 passage
+    - Mixing buffer and input boundary assertions
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Regular_expressions/Character_class | 1 passage
+    - v-mode character class
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Regular_expressions/Quantifier | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Regular_expressions/Unicode_character_class_escape | 1 passage
+    - Scripts and script extensions
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Regular_expressions/Word_boundary_assertion | 1 passage
+    - Word boundary assertion: \\b, \\B
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/Expression_statement | 1 passage
+    - Forbidden expressions
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/await_using | 2 passage
+    - await using with for await...of
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for...in | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function | 1 passage
+    - Redeclarations
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import/with | 2 passage
+    - Text Modules ({ type: "text" })
+    - Using import attributes with dynamic import
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/label | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/return | 1 passage
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/switch | 1 passage
+    - Using switch
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/using | 1 passage
+    - using in a function
+MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/var | 1 passage
+    - Redeclarations

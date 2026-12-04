@@ -1,0 +1,885 @@
+GitHub Docs | https://docs.github.com/en/get-started/accessibility/github-command-palette | 2 passage
+    - Easy access to commands
+    - Closing the command palette
+GitHub Docs | https://docs.github.com/en/get-started/accessibility/keyboard-shortcuts | 1 passage
+    - About keyboard shortcuts
+GitHub Docs | https://docs.github.com/en/get-started/accessibility/managing-your-theme-settings | 1 passage
+    - Managing your theme settings
+GitHub Docs | https://docs.github.com/en/get-started/archiving-your-github-personal-account-and-public-repositories/opting-into-or-out-of-the-github-archive-program-for-your-public-repository | 1 passage
+    - Opting into or out of the GitHub Archive Program for your public repository
+GitHub Docs | https://docs.github.com/en/get-started/archiving-your-github-personal-account-and-public-repositories/requesting-an-archive-of-your-personal-accounts-data | 1 passage
+    - Requesting an archive of your personal account's data
+GitHub Docs | https://docs.github.com/en/get-started/exploring-projects-on-github/contributing-to-a-project | 5 passage
+    - Contributing to a project
+    - About forking
+    - Creating a branch to work on
+    - Making a pull request
+GitHub Docs | https://docs.github.com/en/get-started/exploring-projects-on-github/contributing-to-open-source | 6 passage
+    - Contributing to open source
+    - Why are guidelines important?
+    - Finding the guidelines
+    - Finding an area to contribute
+    - Next steps
+GitHub Docs | https://docs.github.com/en/get-started/exploring-projects-on-github/discovering-projects-on-github | 1 passage
+    - Saving projects you want to revisit
+GitHub Docs | https://docs.github.com/en/get-started/exploring-projects-on-github/finding-ways-to-contribute-to-open-source-on-github | 6 passage
+    - Finding ways to contribute to open source on GitHub
+    - Discovering relevant projects
+    - Using to find open source projects
+    - Using other resources to find projects to contribute to
+    - Checking if the repository is actively maintained
+    - Finding ways to contribute
+GitHub Docs | https://docs.github.com/en/get-started/exploring-projects-on-github/saving-repositories-with-stars | 1 passage
+    - Viewing who has starred a repository
+GitHub Docs | https://docs.github.com/en/get-started/exploring-projects-on-github/using-github-copilot-to-explore-projects | 1 passage
+    - Understanding a repository
+GitHub Docs | https://docs.github.com/en/get-started/git-basics/associating-text-editors-with-git | 1 passage
+    - Using Visual Studio Code as your editor
+GitHub Docs | https://docs.github.com/en/get-started/git-basics/caching-your-github-credentials-in-git | 1 passage
+    - Git Credential Manager
+GitHub Docs | https://docs.github.com/en/get-started/git-basics/configuring-git-to-handle-line-endings | 1 passage
+    - Refreshing a repository after changing line endings
+GitHub Docs | https://docs.github.com/en/get-started/git-basics/git-cheatsheet | 1 passage
+    - Git cheatsheet
+GitHub Docs | https://docs.github.com/en/get-started/git-basics/managing-remote-repositories | 3 passage
+    - Adding a remote repository
+    - Changing a remote repository's URL
+    - Removing a remote repository
+GitHub Docs | https://docs.github.com/en/get-started/git-basics/set-up-git | 2 passage
+    - Using Git
+    - Next steps
+GitHub Docs | https://docs.github.com/en/get-started/git-basics/setting-your-username-in-git | 1 passage
+    - About Git usernames
+GitHub Docs | https://docs.github.com/en/get-started/git-basics/updating-credentials-from-the-macos-keychain | 1 passage
+    - Updating your credentials via Keychain Access
+GitHub Docs | https://docs.github.com/en/get-started/git-basics/why-is-git-always-asking-for-my-credentials | 1 passage
+    - Why is Git always asking for my credentials?
+GitHub Docs | https://docs.github.com/en/get-started/learning-about-github/about-github-code-quality | 1 passage
+    - Costs to consider
+GitHub Docs | https://docs.github.com/en/get-started/learning-about-github/faq-about-changes-to-githubs-plans | 3 passage
+    - If I downgrade from GitHub Team or a Legacy plan to GitHub Free, what features will I lose?
+    - How can I create a GitHub Free or GitHub Team organization?
+    - What is GitHub Community on Discussions?
+GitHub Docs | https://docs.github.com/en/get-started/learning-to-code/developing-your-project-locally | 5 passage
+    - Cloning and opening the repository in
+    - Installing project dependencies
+    - Running and developing your project
+    - What's next?
+GitHub Docs | https://docs.github.com/en/get-started/learning-to-code/finding-and-fixing-your-first-code-vulnerability | 2 passage
+    - Fixing a vulnerability automatically
+    - Next steps
+GitHub Docs | https://docs.github.com/en/get-started/learning-to-code/finding-and-fixing-your-first-dependency-vulnerability | 2 passage
+    - Vulnerability details
+    - Securing your dependencies
+GitHub Docs | https://docs.github.com/en/get-started/learning-to-code/finding-and-understanding-example-code | 9 passage
+    - How can I learn from code on ?
+    - Use to identify a repository
+    - The README.md file
+    - Using
+    - Navigating the source code
+    - Reading comments
+    - Experimenting with small changes
+    - Applying what we've learnt
+GitHub Docs | https://docs.github.com/en/get-started/learning-to-code/getting-feedback-on-your-code-from-github-copilot | 2 passage
+    - About coding collaboratively
+    - 1. Creating the practice repository
+GitHub Docs | https://docs.github.com/en/get-started/learning-to-code/getting-started-with-git | 7 passage
+    - Creating a local repository
+    - Saving snapshots of your project
+    - Bringing your changes into your main branch
+    - Diving deeper into Git on the command line
+    - Experimenting with complex commands
+    - Review and next steps
+GitHub Docs | https://docs.github.com/en/get-started/learning-to-code/learning-to-debug-with-github-copilot | 2 passage
+    - Debugging the file
+    - Running the bugged file
+GitHub Docs | https://docs.github.com/en/get-started/learning-to-code/reusing-other-peoples-code-in-your-projects | 3 passage
+    - Using code from libraries in your project
+    - 1. Finding a library
+    - Using popular libraries
+GitHub Docs | https://docs.github.com/en/get-started/learning-to-code/setting-up-copilot-for-learning-to-code | 1 passage
+    - Can help me learn to code?
+GitHub Docs | https://docs.github.com/en/get-started/learning-to-code/storing-your-secrets-safely | 4 passage
+    - What can happen when a secret is exposed?
+    - 2. Committing a dummy token
+    - 3. Creating a real token
+    - 5. Referencing the token in our action
+GitHub Docs | https://docs.github.com/en/get-started/onboarding/getting-started-with-github-enterprise-server | 2 passage
+    - 3. Using the
+    - Part 5: Connecting with other resources
+GitHub Docs | https://docs.github.com/en/get-started/onboarding/getting-started-with-your-github-account | 7 passage
+    - 4.2. Configuring two-factor authentication
+    - 2. Setting up Git
+    - Creating a repository
+    - 7. Managing notifications
+    - 9. Using
+    - Part 5: Building securely on
+    - 2. Managing your dependencies
+GitHub Docs | https://docs.github.com/en/get-started/showcase-your-expertise-with-github-certifications/registering-for-a-github-certifications-exam | 2 passage
+    - About registration
+    - About identification requirements
+GitHub Docs | https://docs.github.com/en/get-started/start-your-journey/connecting-to-your-code-locally | 2 passage
+    - Signing in to GitHub Desktop
+    - Opening your code in an editor
+GitHub Docs | https://docs.github.com/en/get-started/start-your-journey/creating-a-repository-for-your-project-on-github | 1 passage
+    - Adding a starter web page
+GitHub Docs | https://docs.github.com/en/get-started/start-your-journey/planning-your-work | 2 passage
+    - Moving work across the board
+    - Adding follow up issues
+GitHub Docs | https://docs.github.com/en/get-started/start-your-journey/reviewing-your-proposed-changes | 4 passage
+    - Why review code?
+    - Applying feedback
+    - Merging the pull request
+    - Checking your progress
+GitHub Docs | https://docs.github.com/en/get-started/start-your-journey/what-is-github | 1 passage
+    - Is right for me?
+GitHub Docs | https://docs.github.com/en/get-started/using-git/about-git | 4 passage
+    - About version control and Git
+    - Basic Git commands
+GitHub Docs | https://docs.github.com/en/get-started/using-git/about-git-rebase | 2 passage
+    - An example of using git rebase
+    - Further reading
+GitHub Docs | https://docs.github.com/en/get-started/using-git/about-git-subtree-merges | 1 passage
+    - About subtree merges
+GitHub Docs | https://docs.github.com/en/get-started/using-git/dealing-with-special-characters-in-branch-and-tag-names | 3 passage
+    - About branch and tag names
+    - How to escape special characters in branch and tag names
+    - Restrictions on names in GitHub
+GitHub Docs | https://docs.github.com/en/get-started/using-git/getting-changes-from-a-remote-repository | 2 passage
+    - Cloning a repository
+    - Pulling changes from a remote repository
+GitHub Docs | https://docs.github.com/en/get-started/using-git/pushing-commits-to-a-remote-repository | 1 passage
+    - Deleting a remote branch or tag
+GitHub Docs | https://docs.github.com/en/get-started/using-git/splitting-a-subfolder-out-into-a-new-repository | 1 passage
+    - Splitting a subfolder out into a new repository
+GitHub Docs | https://docs.github.com/en/get-started/using-git/troubleshooting-the-2-gb-push-limit | 1 passage
+    - Splitting up a large push
+GitHub Docs | https://docs.github.com/en/get-started/using-git/using-git-rebase-on-the-command-line | 2 passage
+    - Using Git rebase
+GitHub Docs | https://docs.github.com/en/get-started/using-github-docs/about-versions-of-github-docs | 2 passage
+    - Determining which product you use
+    - GitHub Enterprise Server
+GitHub Docs | https://docs.github.com/en/get-started/using-github-docs/github-docs-api | 2 passage
+    - Searching docs content
+    - llms.txt for AI agents
+GitHub Docs | https://docs.github.com/en/get-started/using-github-docs/using-hover-cards-on-github-docs | 2 passage
+    - About hover cards
+    - Using hover cards with a keyboard
+GitHub Docs | https://docs.github.com/en/get-started/using-github/communicating-on-github | 1 passage
+GitHub Docs | https://docs.github.com/en/get-started/using-github/github-flow | 6 passage
+    - Create a branch
+    - Make changes
+    - Create a pull request
+    - Merge your pull request
+    - Delete your branch
+GitHub Docs | https://docs.github.com/en/get-started/using-github/github-mobile | 2 passage
+    - About GitHub Mobile
+    - Supported languages for GitHub Mobile
+GitHub Docs | https://docs.github.com/en/get-started/using-github/hello-world | 7 passage
+    - Step 1: Create a repository
+    - Step 2: Create a branch
+    - Creating a branch
+    - Step 3: Make and commit changes
+    - Step 5: Merge your pull request
+GitHub Docs | https://docs.github.com/en/get-started/using-github/supported-browsers | 2 passage
+    - About web browser support
+    - Extended support for recommended web browsers
+GitHub Docs | https://docs.github.com/en/get-started/writing-on-github/editing-and-sharing-content-with-gists/creating-gists | 1 passage
+    - About gists
+GitHub Docs | https://docs.github.com/en/get-started/writing-on-github/editing-and-sharing-content-with-gists/forking-and-cloning-gists | 1 passage
+    - Cloning gists
+GitHub Docs | https://docs.github.com/en/get-started/writing-on-github/editing-and-sharing-content-with-gists/moderating-gist-comments | 1 passage
+    - Deleting comments
+GitHub Docs | https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax | 8 passage
+    - Headings
+    - Supported color models
+    - Section links
+    - Images
+    - Referencing issues and pull requests
+    - Using emojis
+    - Footnotes
+GitHub Docs | https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github | 5 passage
+    - Creating or editing your profile README
+    - Adding an image to suit your visitors
+    - Adding a collapsed section
+    - Next steps
+GitHub Docs | https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/about-tasklists | 2 passage
+    - Reordering tasks
+    - Navigating tracked issues
+GitHub Docs | https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/attaching-files | 2 passage
+    - Attaching files
+GitHub Docs | https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/autolinked-references-and-urls | 2 passage
+    - Troubleshooting referencing commit SHAs
+    - Avoiding backlinks to linked references
+GitHub Docs | https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks | 1 passage
+    - Syntax highlighting
+GitHub Docs | https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables | 1 passage
+    - Creating a table
+GitHub Docs | https://docs.github.com/en/get-started/writing-on-github/working-with-saved-replies/about-saved-replies | 1 passage
+    - About saved replies
+GitHub Docs | https://docs.github.com/en/get-started/writing-on-github/working-with-saved-replies/using-saved-replies | 1 passage
+    - Using saved replies
+GitHub Docs | https://docs.github.com/en/pull-requests/concepts/deploying-code | 6 passage
+    - Validating pre-deployment checks
+    - Merging code into the release or main branch
+    - Enforcing requirements at scale
+    - Connecting merges to deployment
+    - Recovering after a merge
+    - Closing pull requests that won't be merged
+GitHub Docs | https://docs.github.com/en/pull-requests/concepts/giving-reviews | 2 passage
+    - Commenting on changes
+    - Requesting changes and approving
+GitHub Docs | https://docs.github.com/en/pull-requests/concepts/helping-others-review-your-changes | 2 passage
+    - Provide context and guidance
+    - Review your own pull request first
+GitHub Docs | https://docs.github.com/en/pull-requests/concepts/resolving-reviews | 1 passage
+    - Implementing changes and fixing code
+GitHub Docs | https://docs.github.com/en/pull-requests/get-started/about-forks | 1 passage
+    - How forks connect to the upstream repository
+GitHub Docs | https://docs.github.com/en/pull-requests/get-started/about-pull-requests | 3 passage
+    - Why use pull requests
+    - What you can do with pull requests
+    - Key parts of a pull request
+GitHub Docs | https://docs.github.com/en/pull-requests/get-started/about-stacked-prs | 2 passage
+    - About stacked pull requests
+    - Rebasing
+GitHub Docs | https://docs.github.com/en/pull-requests/get-started/pull-request-quickstart | 4 passage
+    - Branch or fork the repository
+    - Author or edit your code
+    - Commit frequently
+    - Request a review
+GitHub Docs | https://docs.github.com/en/pull-requests/get-started/reviewing-pull-requests-quickstart | 3 passage
+    - Quickstart for reviewing pull requests
+    - Comment on the changes
+    - Submit your review
+GitHub Docs | https://docs.github.com/en/pull-requests/get-started/stacked-prs-quickstart | 1 passage
+    - Create your first stack
+GitHub Docs | https://docs.github.com/en/pull-requests/how-tos/commit-changes/comparing-commits | 3 passage
+    - Comparing branches
+    - Comparing commits
+    - Comparing across forks
+GitHub Docs | https://docs.github.com/en/pull-requests/how-tos/commit-changes/creating-a-commit-with-multiple-authors | 1 passage
+    - Creating commits with an on-behalf-of badge on the command line
+GitHub Docs | https://docs.github.com/en/pull-requests/how-tos/commit-changes/managing-branches-within-your-repository | 1 passage
+    - Deleting a branch
+GitHub Docs | https://docs.github.com/en/pull-requests/how-tos/create-pull-requests/changing-the-base-branch-of-a-pull-request | 1 passage
+    - Changing the base branch of a pull request
+GitHub Docs | https://docs.github.com/en/pull-requests/how-tos/create-pull-requests/creating-a-pull-request | 2 passage
+    - Creating a pull request
+    - Further reading
+GitHub Docs | https://docs.github.com/en/pull-requests/how-tos/create-pull-requests/creating-a-pull-request-from-a-fork | 1 passage
+    - Creating a pull request from a fork
+GitHub Docs | https://docs.github.com/en/pull-requests/how-tos/create-pull-requests/creating-stacked-pull-requests | 2 passage
+    - Turning existing pull requests into a stack
+    - Add to an existing stack from the website
+GitHub Docs | https://docs.github.com/en/pull-requests/how-tos/create-pull-requests/managing-stacked-pull-requests | 3 passage
+    - Rebasing your stack
+    - Restructuring a stack
+    - Unstacking from the website
+GitHub Docs | https://docs.github.com/en/pull-requests/how-tos/create-pull-requests/requesting-a-pull-request-review | 1 passage
+    - Requesting reviews from collaborators and organization members
+GitHub Docs | https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/automatically-merging-a-pull-request | 4 passage
+    - About auto-merge
+    - Enabling auto-merge
+    - Disabling auto-merge
+GitHub Docs | https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/closing-a-pull-request | 1 passage
+    - Closing a pull request
+GitHub Docs | https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/merging-a-pull-request | 2 passage
+    - Merging a pull request
+GitHub Docs | https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/merging-a-pull-request-with-a-merge-queue | 1 passage
+    - Adding a pull request to a merge queue
+GitHub Docs | https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/merging-stacked-pull-requests | 1 passage
+    - Merge requirements
+GitHub Docs | https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/optimizing-ci-for-stacked-pull-requests | 2 passage
+    - How workflows run for a stack
+    - Accessing stack metadata
+GitHub Docs | https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/troubleshooting-required-status-checks | 3 passage
+    - Troubleshooting required status checks
+    - Checks from some workflow jobs are not evaluated
+GitHub Docs | https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/troubleshooting-stacked-pull-requests | 3 passage
+    - A pull request can't be merged
+    - A pull request was removed from the merge queue
+    - You closed a pull request in the middle of the stack
+GitHub Docs | https://docs.github.com/en/pull-requests/how-tos/review-pull-requests/approving-a-pull-request-with-required-reviews | 1 passage
+    - Approving a pull request with required reviews
+GitHub Docs | https://docs.github.com/en/pull-requests/how-tos/review-pull-requests/checking-out-pull-requests-locally | 1 passage
+    - Checking out pull requests locally
+GitHub Docs | https://docs.github.com/en/pull-requests/how-tos/review-pull-requests/commenting-on-a-pull-request | 1 passage
+    - Resolving conversations
+GitHub Docs | https://docs.github.com/en/pull-requests/how-tos/review-pull-requests/incorporating-feedback-in-your-pull-request | 1 passage
+    - Applying suggested changes
+GitHub Docs | https://docs.github.com/en/pull-requests/how-tos/review-pull-requests/reviewing-proposed-changes-in-a-pull-request | 4 passage
+    - Understanding the purpose of the pull request
+    - Reviewing a pull request
+    - Reviewing dependency changes
+    - Submitting your review
+GitHub Docs | https://docs.github.com/en/pull-requests/how-tos/review-pull-requests/reviewing-stacked-pull-requests | 1 passage
+    - Addressing review feedback
+GitHub Docs | https://docs.github.com/en/pull-requests/how-tos/work-with-forks/detaching-a-fork | 2 passage
+    - Converting a fork into a standalone repository
+    - Manually leaving the fork network
+GitHub Docs | https://docs.github.com/en/pull-requests/how-tos/work-with-forks/fork-a-repo | 5 passage
+    - Forking a repository
+    - Configuring Git to sync your fork with the upstream repository
+    - Editing a fork
+    - Find another repository to fork
+GitHub Docs | https://docs.github.com/en/pull-requests/how-tos/work-with-forks/syncing-a-fork | 1 passage
+    - Syncing a fork branch from the command line
+GitHub Docs | https://docs.github.com/en/pull-requests/reference/branches | 4 passage
+    - About branches
+    - About the default branch
+    - About three-dot comparison on GitHub
+    - Merging often
+GitHub Docs | https://docs.github.com/en/pull-requests/reference/forks | 1 passage
+    - Permissions of forks
+GitHub Docs | https://docs.github.com/en/pull-requests/reference/managing-and-standardizing-pull-requests | 3 passage
+    - Using pull request templates
+    - Defining code owners
+    - Using rulesets
+GitHub Docs | https://docs.github.com/en/pull-requests/reference/pull-request-merges | 2 passage
+    - Merge message for a squash merge
+    - Squashing and merging a long-running branch
+GitHub Docs | https://docs.github.com/en/pull-requests/reference/pull-requests | 4 passage
+    - Pull requests
+    - Draft pull requests
+    - Differences between commits on compare and pull request pages
+    - Shared repository model
+GitHub Docs | https://docs.github.com/en/pull-requests/reference/stacked-prs-cli-commands | 6 passage
+    - gh stack modify
+    - gh stack submit
+    - gh stack rebase
+    - gh stack merge
+    - gh stack alias
+GitHub Docs | https://docs.github.com/en/pull-requests/reference/stacked-pull-requests | 4 passage
+    - Stacked pull requests
+    - Trunks for stacked pull requests
+    - Rebasing
+    - Linear history
+GitHub Docs | https://docs.github.com/en/pull-requests/reference/stacked-pull-requests-apis-and-webhooks | 2 passage
+    - REST API
+    - GraphQL API
+GitHub Docs | https://docs.github.com/en/pull-requests/reference/status-checks | 3 passage
+    - Status checks
+    - Checks
+    - Skipping and requesting checks for individual commits
+GitHub Docs | https://docs.github.com/en/pull-requests/tutorials/roll-out-stacked-prs | 5 passage
+    - 2. Make sure the foundations are in place
+    - 3. Pilot with a small group
+    - 4. Roll out and support adoption
+    - 5. Update your programmatic tooling
+GitHub Docs | https://docs.github.com/en/pull-requests/tutorials/stack-code-changes-in-pull-requests | 6 passage
+    - Stack code changes in pull requests
+    - Prerequisites
+    - 2. Build the bottom layer first
+    - 4. Review the pull requests yourself before asking for a review
+    - 6. Iterate on feedback
+    - 7. Merge from the bottom layer
+GitHub Docs | https://docs.github.com/en/repositories/archiving-a-github-repository/about-archiving-content-and-data-on-github | 1 passage
+    - Adding an open source license to increase archivability
+GitHub Docs | https://docs.github.com/en/repositories/archiving-a-github-repository/archiving-repositories | 2 passage
+    - About repository archival
+GitHub Docs | https://docs.github.com/en/repositories/archiving-a-github-repository/backing-up-a-repository | 1 passage
+    - Backing up a repository
+GitHub Docs | https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content | 2 passage
+    - Issuing a persistent identifier for your repository with Zenodo
+GitHub Docs | https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/configuring-pull-request-merges/about-merge-methods-on-github | 1 passage
+    - About merge methods on GitHub
+GitHub Docs | https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/configuring-pull-request-merges/configuring-commit-rebasing-for-pull-requests | 1 passage
+    - Configuring commit rebasing for pull requests
+GitHub Docs | https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/configuring-pull-request-merges/configuring-commit-squashing-for-pull-requests | 1 passage
+    - Configuring commit squashing for pull requests
+GitHub Docs | https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/configuring-pull-request-merges/managing-a-merge-queue | 4 passage
+    - Configuring continuous integration (CI) workflows for merge queues
+    - Triggering merge group checks with third-party CI providers
+    - Failing CI
+    - Jumping to the top of the queue
+GitHub Docs | https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/configuring-pull-request-merges/managing-suggestions-to-update-pull-request-branches | 1 passage
+    - About suggestions to update a pull request branch
+GitHub Docs | https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/configuring-pull-request-merges/managing-the-automatic-deletion-of-branches | 1 passage
+    - Managing the automatic deletion of branches
+GitHub Docs | https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-branches-in-your-repository/changing-the-default-branch | 1 passage
+    - About changing the default branch
+GitHub Docs | https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-branches-in-your-repository/viewing-branches-in-your-repository | 1 passage
+    - Viewing branches in your repository
+GitHub Docs | https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches | 7 passage
+    - Lock branch
+    - Do not allow bypassing the above settings
+    - Restrict who can push to matching branches
+    - Allow force pushes
+    - Allow deletions
+GitHub Docs | https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/managing-a-branch-protection-rule | 3 passage
+    - Creating a branch protection rule
+GitHub Docs | https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets | 1 passage
+    - About rulesets and protected branches
+GitHub Docs | https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/available-rules-for-rulesets | 13 passage
+    - Require linear history
+    - Require deployments to succeed before merging
+    - Require signed commits
+    - Additional approval for unattributed pull requests
+    - Require status checks to pass before merging
+    - Block force pushes
+    - Using a workflow file
+    - Using "Evaluate" mode for ruleset workflows
+GitHub Docs | https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/converting-branch-protections-to-rulesets | 3 passage
+    - About converting branch protections to rulesets
+    - Converting branch protection rules for a repository
+    - Choosing an enforcement status
+GitHub Docs | https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/creating-rulesets-for-a-repository | 1 passage
+GitHub Docs | https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/managing-rulesets-for-a-repository | 2 passage
+    - Editing a ruleset
+    - Viewing insights for rulesets
+GitHub Docs | https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/troubleshooting-rules | 1 passage
+    - Troubleshooting rulesets
+GitHub Docs | https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories | 3 passage
+    - About repositories
+    - About internal repositories
+    - Next steps
+GitHub Docs | https://docs.github.com/en/repositories/creating-and-managing-repositories/best-practices-for-repositories | 1 passage
+    - Secure your repository
+GitHub Docs | https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository | 3 passage
+    - Creating a new repository
+    - Creating a new repository from the web UI
+    - Creating a new repository from a URL query
+GitHub Docs | https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template | 1 passage
+    - About repository templates
+GitHub Docs | https://docs.github.com/en/repositories/creating-and-managing-repositories/deleting-a-repository | 1 passage
+    - Deleting a repository
+GitHub Docs | https://docs.github.com/en/repositories/creating-and-managing-repositories/duplicating-a-repository | 1 passage
+    - Mirroring a repository that contains objects
+GitHub Docs | https://docs.github.com/en/repositories/creating-and-managing-repositories/repository-limits | 2 passage
+    - Pull requests limits
+    - Rebase limits
+GitHub Docs | https://docs.github.com/en/repositories/creating-and-managing-repositories/transferring-a-repository | 4 passage
+    - What's transferred with a repository?
+    - Repository transfers and organizations
+    - Transferring a repository owned by your personal account
+GitHub Docs | https://docs.github.com/en/repositories/creating-and-managing-repositories/troubleshooting-cloning-errors | 4 passage
+    - Check your permissions
+    - Error: Repository not found
+    - Check your spelling
+    - Checking your permissions
+GitHub Docs | https://docs.github.com/en/repositories/creating-and-managing-repositories/viewing-all-your-repositories | 1 passage
+    - Create a saved view
+GitHub Docs | https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-citation-files | 1 passage
+    - Other citation files
+GitHub Docs | https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners | 3 passage
+    - CODEOWNERS and forks
+    - CODEOWNERS syntax
+GitHub Docs | https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes | 1 passage
+    - Auto-generated table of contents for markdown files
+GitHub Docs | https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics | 1 passage
+    - Adding topics to your repository
+GitHub Docs | https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/displaying-a-sponsor-button-in-your-repository | 1 passage
+    - About FUNDING files
+GitHub Docs | https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository | 4 passage
+    - Determining the location of your license
+    - Searching GitHub by license type
+    - Applying a license to a repository with an existing license
+    - Disclaimer
+GitHub Docs | https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/disabling-pull-requests | 1 passage
+    - Disabling pull requests
+GitHub Docs | https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/managing-github-actions-settings-for-a-repository | 2 passage
+    - Managing access for a private repository in an organization
+    - Configuring cache settings for your repository
+GitHub Docs | https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/managing-security-and-analysis-settings-for-your-repository | 1 passage
+    - Granting access to security alerts
+GitHub Docs | https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/configuring-autolinks-to-reference-external-resources | 2 passage
+    - About autolinks
+    - Configuring autolinks to reference external resources
+GitHub Docs | https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/managing-pull-request-reviews-in-your-repository | 1 passage
+    - About code review limits
+GitHub Docs | https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/managing-the-commit-signoff-policy-for-your-repository | 1 passage
+    - About commit signoffs
+GitHub Docs | https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/managing-the-forking-policy-for-your-repository | 1 passage
+    - Managing the forking policy for your repository
+GitHub Docs | https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/managing-the-push-policy-for-your-repository | 1 passage
+    - Limiting how many branches and tags can be updated in a single push
+GitHub Docs | https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility | 1 passage
+    - Changing from public to private
+GitHub Docs | https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases | 1 passage
+    - About releases
+GitHub Docs | https://docs.github.com/en/repositories/releasing-projects-on-github/automatically-generated-release-notes | 1 passage
+    - Example configurations
+GitHub Docs | https://docs.github.com/en/repositories/releasing-projects-on-github/automation-for-release-forms-with-query-parameters | 1 passage
+    - Supported query parameters
+GitHub Docs | https://docs.github.com/en/repositories/releasing-projects-on-github/linking-to-releases | 1 passage
+    - Linking to the latest release
+GitHub Docs | https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository | 1 passage
+    - Creating a release
+GitHub Docs | https://docs.github.com/en/repositories/viewing-activity-and-data-for-your-repository/about-repository-graphs | 2 passage
+    - About repository graphs
+GitHub Docs | https://docs.github.com/en/repositories/viewing-activity-and-data-for-your-repository/understanding-connections-between-repositories | 2 passage
+    - Accessing the forks page
+    - Viewing the dependencies of a repository
+GitHub Docs | https://docs.github.com/en/repositories/viewing-activity-and-data-for-your-repository/using-the-activity-view-to-see-changes-to-a-repository | 1 passage
+    - About the activity view
+GitHub Docs | https://docs.github.com/en/repositories/viewing-activity-and-data-for-your-repository/viewing-a-projects-contributors | 2 passage
+    - Troubleshooting contributors
+GitHub Docs | https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files | 1 passage
+    - Editing files in another user's repository
+GitHub Docs | https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github | 3 passage
+    - About size limits on
+    - File size limits
+    - Removing a file that was added in an earlier commit
+GitHub Docs | https://docs.github.com/en/repositories/working-with-files/managing-large-files/collaboration-with-git-large-file-storage | 2 passage
+    - Collaboration with Git Large File Storage
+    - Viewing large files in pull requests
+GitHub Docs | https://docs.github.com/en/repositories/working-with-files/managing-large-files/installing-git-large-file-storage | 1 passage
+    - Installing Git Large File Storage
+GitHub Docs | https://docs.github.com/en/repositories/working-with-files/using-files/downloading-source-code-archives | 1 passage
+    - Overview of source code archives
+GitHub Docs | https://docs.github.com/en/repositories/working-with-files/using-files/navigating-code-on-github | 2 passage
+    - About navigating code on GitHub
+    - Troubleshooting code navigation
+GitHub Docs | https://docs.github.com/en/repositories/working-with-files/using-files/viewing-and-understanding-files | 1 passage
+    - Viewing the line-by-line revision history for a file
+GitHub Docs | https://docs.github.com/en/repositories/working-with-files/using-files/working-with-non-code-files | 5 passage
+    - Rendering and diffing images
+    - Fixing slow performance
+    - Handling errors
+    - Visualizing attribute changes
+    - Known issues
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/01-introduction/sections/about-version-control.asc | 4 passage
+    - About Version Control
+    - Local Version Control Systems
+    - Centralized Version Control Systems
+    - Distributed Version Control Systems
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/01-introduction/sections/first-time-setup.asc | 2 passage
+    - Your Editor
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/01-introduction/sections/history.asc | 2 passage
+    - A Short History of Git
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/01-introduction/sections/installing.asc | 4 passage
+    - Installing Git
+    - Installing on Linux
+    - Installing on macOS
+    - Installing on Windows
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/01-introduction/sections/what-is-git.asc | 3 passage
+    - Snapshots, Not Differences
+    - Nearly Every Operation Is Local
+    - Git Has Integrity
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/02-git-basics/sections/aliases.asc | 1 passage
+    - Git Aliases
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/02-git-basics/sections/getting-a-repository.asc | 1 passage
+    - Getting a Git Repository
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/02-git-basics/sections/recording-changes.asc | 12 passage
+    - Recording Changes to the Repository
+    - Checking the Status of Your Files
+    - Tracking New Files
+    - Staging Modified Files
+    - Viewing Your Staged and Unstaged Changes
+    - Committing Your Changes
+    - Skipping the Staging Area
+    - Removing Files
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/02-git-basics/sections/remotes.asc | 7 passage
+    - Working with Remotes
+    - Adding Remote Repositories
+    - Fetching and Pulling from Your Remotes
+    - Pushing to Your Remotes
+    - Renaming and Removing Remotes
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/02-git-basics/sections/tagging.asc | 6 passage
+    - Tagging
+    - Listing Your Tags
+    - Annotated Tags
+    - Tagging Later
+    - Sharing Tags
+    - Checking out Tags
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/02-git-basics/sections/undoing.asc | 5 passage
+    - Undoing Things
+    - Unstaging a Staged File
+    - Unmodifying a Modified File
+    - Unstaging a Staged File with git restore
+    - Unmodifying a Modified File with git restore
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/02-git-basics/sections/viewing-history.asc | 4 passage
+    - Viewing the Commit History
+    - Limiting Log Output
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/03-git-branching/sections/basic-branching-and-merging.asc | 5 passage
+    - Basic Branching and Merging
+    - Basic Branching
+    - Basic Merging
+    - Basic Merge Conflicts
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/03-git-branching/sections/branch-management.asc | 2 passage
+    - Branch Management
+    - Changing a branch name
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/03-git-branching/sections/nutshell.asc | 5 passage
+    - Creating a New Branch
+    - Switching Branches
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/03-git-branching/sections/rebasing.asc | 9 passage
+    - Rebasing
+    - The Basic Rebase
+    - More Interesting Rebases
+    - Rebase When You Rebase
+    - Rebase vs. Merge
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/03-git-branching/sections/remote-branches.asc | 4 passage
+    - Remote Branches
+    - Tracking Branches
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/03-git-branching/sections/workflows.asc | 3 passage
+    - Branching Workflows
+    - Long-Running Branches
+    - Topic Branches
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/04-git-server/sections/git-daemon.asc | 3 passage
+    - Git Daemon
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/04-git-server/sections/git-on-a-server.asc | 3 passage
+    - Putting the Bare Repository on a Server
+    - Small Setups
+    - SSH Access
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/04-git-server/sections/gitlab.asc | 5 passage
+    - GitLab
+    - Installation
+    - Groups
+    - Projects
+    - Hooks
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/04-git-server/sections/gitweb.asc | 3 passage
+    - GitWeb
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/04-git-server/sections/protocols.asc | 7 passage
+    - The Cons
+    - Dumb HTTP
+    - The SSH Protocol
+    - The Pros
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/04-git-server/sections/setting-up-server.asc | 3 passage
+    - Setting Up the Server
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/04-git-server/sections/smart-http.asc | 1 passage
+    - Smart HTTP
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/05-distributed-git/sections/contributing.asc | 13 passage
+    - Contributing to a Project
+    - Commit Guidelines
+    - Private Small Team
+    - Private Managed Team
+    - Forked Public Project
+    - Public Project over Email
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/05-distributed-git/sections/distributed-workflows.asc | 7 passage
+    - Distributed Workflows
+    - Centralized Workflow
+    - Integration-Manager Workflow
+    - Dictator and Lieutenants Workflow
+    - Workflows Summary
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/05-distributed-git/sections/maintaining.asc | 13 passage
+    - Maintaining a Project
+    - Working in Topic Branches
+    - Applying a Patch with apply
+    - Applying a Patch with am
+    - Determining What Is Introduced
+    - Merging Workflows
+    - Large-Merging Workflows
+    - Rerere
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/06-github/sections/1-setting-up-account.asc | 3 passage
+    - Account Setup and Configuration
+    - SSH Access
+    - Your Avatar
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/06-github/sections/2-contributing.asc | 17 passage
+    - Forking Projects
+    - The GitHub Flow
+    - Creating a Pull Request
+    - Iterating on a Pull Request
+    - Pull Requests as Patches
+    - Keeping up with Upstream
+    - References
+    - Keep your GitHub public repository up-to-date
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/06-github/sections/3-maintaining.asc | 14 passage
+    - Creating a New Repository
+    - Managing Pull Requests
+    - Email Notifications
+    - Collaborating on the Pull Request
+    - Pull Request Refs
+    - README
+    - CONTRIBUTING
+    - Changing the Default Branch
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/06-github/sections/4-managing-organization.asc | 4 passage
+    - Managing an organization
+    - Organization Basics
+    - Teams
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/06-github/sections/5-scripting.asc | 4 passage
+    - The GitHub API
+    - Commenting on an Issue
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/07-git-tools/sections/advanced-merging.asc | 19 passage
+    - Advanced Merging
+    - Merge Conflicts
+    - Aborting a Merge
+    - Manual File Re-merging
+    - Checking Out Conflicts
+    - Merge Log
+    - Combined Diff Format
+    - Undoing Merges
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/07-git-tools/sections/bundling.asc | 1 passage
+    - Bundling
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/07-git-tools/sections/credentials.asc | 4 passage
+    - Credential Storage
+    - Under the Hood
+    - A Custom Credential Cache
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/07-git-tools/sections/debugging.asc | 2 passage
+    - Debugging with Git
+    - File Annotation
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/07-git-tools/sections/interactive-staging.asc | 3 passage
+    - Interactive Staging
+    - Staging Patches
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/07-git-tools/sections/replace.asc | 3 passage
+    - Replace
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/07-git-tools/sections/rerere.asc | 2 passage
+    - Rerere
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/07-git-tools/sections/reset.asc | 10 passage
+    - Reset Demystified
+    - The HEAD
+    - The Index
+    - The Workflow
+    - Step 3: Updating the Working Directory (--hard)
+    - Recap
+    - Reset With a Path
+    - Squashing
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/07-git-tools/sections/revision-selection.asc | 4 passage
+    - Short SHA-1
+    - Commit Ranges
+    - Multiple Points
+    - Triple Dot
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/07-git-tools/sections/rewriting-history.asc | 10 passage
+    - Changing the Last Commit
+    - Changing Multiple Commit Messages
+    - Deleting a commit
+    - The Nuclear Option: filter-branch
+    - Removing a File from Every Commit
+    - Changing Email Addresses Globally
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/07-git-tools/sections/searching.asc | 4 passage
+    - Searching
+    - Git Grep
+    - Line Log Search
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/07-git-tools/sections/signing.asc | 4 passage
+    - Signing Your Work
+    - Signing Commits
+    - Everyone Must Sign
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/07-git-tools/sections/stashing-cleaning.asc | 5 passage
+    - Stashing and Cleaning
+    - Stashing Your Work
+    - Creative Stashing
+    - Cleaning your Working Directory
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/07-git-tools/sections/submodules.asc | 16 passage
+    - Submodules
+    - Starting with Submodules
+    - Cloning a Project with Submodules
+    - Pulling in Upstream Changes from the Submodule Remote
+    - Working on a Submodule
+    - Publishing Submodule Changes
+    - Merging Submodule Changes
+    - Switching branches
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/07-git-tools/sections/subtree-merges.asc | 2 passage
+    - Subtree Merging
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/08-customizing-git/sections/attributes.asc | 4 passage
+    - Binary Files
+    - Keyword Expansion
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/08-customizing-git/sections/config.asc | 8 passage
+    - core.editor
+    - help.autocorrect
+    - color.*
+    - External Merge and Diff Tools
+    - core.autocrlf
+    - receive.fsckObjects
+    - receive.denyDeletes
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/08-customizing-git/sections/hooks.asc | 8 passage
+    - Git Hooks
+    - Installing a Hook
+    - Committing-Workflow Hooks
+    - Email Workflow Hooks
+    - Other Client Hooks
+    - update
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/08-customizing-git/sections/policy.asc | 6 passage
+    - Server-Side Hook
+    - Enforcing a Specific Commit-Message Format
+    - Enforcing a User-Based ACL System
+    - Testing It Out
+    - Client-Side Hooks
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/09-git-and-other-scms/sections/client-hg.asc | 4 passage
+    - Git and Mercurial
+    - git-remote-hg
+    - Getting Started
+    - Branches and Bookmarks
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/09-git-and-other-scms/sections/client-p4.asc | 14 passage
+    - Setting Up
+    - Fusion Configuration
+    - Git-Fusion Summary
+    - Git-p4
+    - Getting Started
+    - Workflow
+    - Branching
+    - Git and Perforce Summary
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/09-git-and-other-scms/sections/client-svn.asc | 13 passage
+    - Git and Subversion
+    - Getting Started
+    - Committing Back to Subversion
+    - Pulling in New Changes
+    - Creating a New SVN Branch
+    - Switching Active Branches
+    - Subversion Commands
+    - SVN Style History
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/09-git-and-other-scms/sections/import-custom.asc | 5 passage
+    - A Custom Importer
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/09-git-and-other-scms/sections/import-hg.asc | 1 passage
+    - Mercurial
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/09-git-and-other-scms/sections/import-svn.asc | 1 passage
+    - Subversion
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/10-git-internals/sections/environment.asc | 6 passage
+    - Global Behavior
+    - Committing
+    - Diffing and Merging
+    - Debugging
+    - Miscellaneous
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/10-git-internals/sections/maintenance.asc | 4 passage
+    - Maintenance
+    - Removing Objects
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/10-git-internals/sections/objects.asc | 10 passage
+    - Git Objects
+    - Tree Objects
+    - Commit Objects
+    - Object Storage
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/10-git-internals/sections/packfiles.asc | 4 passage
+    - Packfiles
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/10-git-internals/sections/plumbing-porcelain.asc | 1 passage
+    - Plumbing and Porcelain
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/10-git-internals/sections/refs.asc | 2 passage
+    - Tags
+    - Remotes
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/10-git-internals/sections/refspec.asc | 2 passage
+    - The Refspec
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/10-git-internals/sections/transfer-protocols.asc | 4 passage
+    - The Dumb Protocol
+    - SSH
+    - HTTP(S)
+    - Downloading Data
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/A-git-in-other-environments/sections/bash.asc | 1 passage
+    - Git in Bash
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/A-git-in-other-environments/sections/guis.asc | 9 passage
+    - Graphical Interfaces
+    - gitk and git-gui
+    - GitHub for macOS and Windows
+    - Installation
+    - Recommended Workflow
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/A-git-in-other-environments/sections/jetbrainsides.asc | 1 passage
+    - Git in IntelliJ / PyCharm / WebStorm / PhpStorm / RubyMine
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/A-git-in-other-environments/sections/powershell.asc | 2 passage
+    - Git in PowerShell
+    - Prerequisites (Windows only)
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/A-git-in-other-environments/sections/sublimetext.asc | 1 passage
+    - Git in Sublime Text
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/A-git-in-other-environments/sections/visualstudio.asc | 1 passage
+    - Git in Visual Studio
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/A-git-in-other-environments/sections/visualstudiocode.asc | 1 passage
+    - Git in Visual Studio Code
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/A-git-in-other-environments/sections/zsh.asc | 2 passage
+    - Git in Zsh
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/B-embedding-git/sections/command-line.asc | 1 passage
+    - Command-line Git
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/B-embedding-git/sections/dulwich.asc | 1 passage
+    - Dulwich
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/B-embedding-git/sections/go-git.asc | 1 passage
+    - Advanced Functionality
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/B-embedding-git/sections/jgit.asc | 3 passage
+    - Plumbing
+    - Porcelain
+    - Further Reading
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/B-embedding-git/sections/libgit2.asc | 3 passage
+    - Libgit2
+    - Advanced Functionality
+    - objective-git
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/contributors.asc | 1 passage
+    - Contributors
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/dedication.asc | 1 passage
+    - Dedications
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/introduction.asc | 5 passage
+Pro Git (2nd ed.) | https://github.com/progit/progit2/blob/a013e32/book/preface_schacon.asc | 1 passage
+    - Preface by Scott Chacon

@@ -1,0 +1,404 @@
+==================== python
+N How do I define a function with default argument values in Python?
+     0.64  py_00131  How can I overload constructors (or methods) in Python?
+     0.58  py_00682  Special parameters
+     0.58  py_00101  Why are default values shared between objects?
+N What is the difference between a list and a tuple in Python?
+     0.75  py_00696  Tuples and Sequences
+     0.74  py_00014  Why are there separate tuple and list data types?
+     0.71  py_00695  Tuples and Sequences
+N How can I read a text file line by line in Python?
+     0.50  py_00745  Methods of file objects
+     0.48  py_00782  Command-line arguments
+     0.46  py_00749  Interactive Input Editing and History Substitution
+N How do I handle an exception and still run cleanup code afterwards?
+     0.51  py_00717  Defining Clean-up Actions
+     0.49  py_00720  Predefined Clean-up Actions
+     0.45  py_00711  Handling Exceptions
+N How do I remove a file from the disk using Python?
+     0.57  py_00079  How do I delete a file? (And other file questions...)
+     0.43  py_00745  Methods of file objects
+     0.42  pgit_00028  Removing Files
+N Why does changing a list inside a function also change it outside?
+     0.59  py_00102  Why did changing list 'y' also change list 'x'?
+     0.47  py_00100  Why are default values shared between objects?
+     0.44  py_00677  Defining Functions
+N How do I put variables inside a formatted string?
+     0.66  py_00736  Fancier output formatting
+     0.59  py_00735  Fancier output formatting
+     0.55  py_00739  The string format() method
+N How can I copy a list so that changes do not affect the original?
+     0.48  py_00102  Why did changing list 'y' also change list 'x'?
+     0.48  py_00120  How do I create a multidimensional list?
+     0.48  py_00022  Why doesn't list.sort() return the sorted list?
+N How do I write unit tests for my Python code?
+     0.68  py_00073  How do I test a Python program or component?
+     0.66  py_00074  How do I test a Python program or component?
+     0.66  py_00025  How do you specify and enforce an interface spec in Python?
+N How do I parse command line arguments in a script?
+     0.63  py_00195  Introducing Positional arguments
+     0.61  py_00203  Custom type converters
+     0.59  py_00782  Command-line arguments
+K python slicing strings
+     0.56  py_00759  Text
+     0.55  py_00760  Text
+     0.54  py_00761  Lists
+K dictionary comprehension
+     0.53  py_00692  List Comprehensions
+     0.45  py_00700  Dictionaries
+     0.39  pg_00754  Dictionaries
+K virtual environment venv [SKOR RENDAH]
+     0.34  py_00797  Creating Virtual Environments
+     0.31  pgit_00300  Setting Up
+     0.31  mdn_00026  Pre-project housekeeping
+K list sort key function
+     0.66  py_00572  Sorting Basics
+     0.62  py_00573  Key Functions
+     0.58  py_00574  Operator Module Functions and Partial Function Evaluation
+K logging levels configuration
+     0.67  py_00424  Using a context manager for selective logging
+     0.66  py_00442  When to use logging
+     0.63  py_00462  Logging Levels
+K generator yield
+     0.71  py_00327  Passing values into a generator
+     0.65  py_00326  Passing values into a generator
+     0.61  py_00325  Passing values into a generator
+K floating point rounding error
+     0.62  py_00723  Floating-Point Arithmetic: Issues and Limitations
+     0.60  py_00727  Floating-Point Arithmetic: Issues and Limitations
+     0.59  py_00724  Floating-Point Arithmetic: Issues and Limitations
+K unicode encoding errors
+     0.65  py_00605  Tips for Writing Unicode-aware Programs
+     0.59  py_00584  Encodings
+     0.58  py_00599  Reading and Writing Unicode Data
+P My script crashes when it opens a file with accents, how do I tell it which character set to use?
+     0.53  py_00592  Unicode Literals in Python Source Code
+     0.50  py_00603  Unicode filenames
+     0.48  py_00602  Reading and Writing Unicode Data
+P How do I make a loop that keeps asking until the user types something valid?
+     0.46  py_00711  Handling Exceptions
+     0.44  mdn_00633  What went wrong?
+     0.41  pg_00765  Operator Type Resolution
+P Is there a way to let a function accept any number of arguments?
+     0.44  py_00682  Special parameters
+     0.44  py_00202  Conflicting options
+     0.43  py_00332  The functools module
+P How can I measure how long a piece of code takes to run?
+     0.57  py_00784  Performance measurement
+     0.48  pg_00615  Per-Statement Report
+     0.44  pg_00616  Interpreting Results
+P I want my program to report what it is doing without putting print everywhere
+     0.50  py_00036  How do I catch the output from PyErr_Print() (or anything th
+     0.45  py_00374  Multiple handlers and formatters
+     0.45  py_00448  Advanced Logging Tutorial
+P Is there a way to step through my program line by line to find a bug?
+     0.49  py_00710  Exceptions
+     0.44  py_00312  Ease of debugging and testing
+     0.43  py_00089  Is there a source code-level debugger with breakpoints and s
+P Why can't I use a list as a key in a lookup table? [SUMBER BEDA]
+     0.45  pg_00656  FROM Clause
+     0.45  py_00699  Dictionaries
+     0.43  py_00015  Why are there separate tuple and list data types?
+==================== database
+N How do I create an index on a column in PostgreSQL?
+     0.49  pg_00349  CREATE INDEX Progress Reporting
+     0.48  pg_00649  Rebuilding Indexes Concurrently
+     0.47  pg_00510  Building Indexes Concurrently - Notes
+N What is the difference between INNER JOIN and LEFT JOIN?
+     0.62  pg_00391  Join Method Advice
+     0.57  pg_00370  Parallel Joins
+     0.51  pg_00382  Controlling the Planner with Explicit JOIN Clauses
+N How do I make several SQL statements succeed or fail together?
+     0.44  pg_00164  Setting Callbacks
+     0.41  pg_00409  Executing Dynamic Commands
+     0.38  mdn_00633  What went wrong?
+N How can I limit the number of rows returned by a query?
+     0.52  pg_00415  Cursors
+     0.46  pg_00209  GIN Tips and Tricks
+     0.39  pg_00721  Arguments
+N How do I add a foreign key constraint to an existing table?
+     0.62  pg_00138  Foreign Keys
+     0.54  pg_00471  ALTER FOREIGN TABLE - Description
+     0.50  pg_00145  Adding a Column
+N How do I back up a PostgreSQL database?
+     0.63  pg_00582  pg_basebackup - Notes
+     0.60  pg_00027  File System Level Backup
+     0.60  pg_00701  Upgrading Data via pg_dumpall
+N How do I give a user permission to read a table?
+     0.51  pg_00693  Rules and Privileges
+     0.42  pg_00509  Writing SECURITY DEFINER Functions Safely
+     0.40  pg_00243  column_privileges Columns
+N How can I see how PostgreSQL plans to run my query?
+     0.58  pg_00670  SHOW - Description
+     0.57  pg_00023  auto_explain — log execution plans of slow queries
+     0.52  pg_00389  Getting Started
+N Which data types can store dates and times in PostgreSQL?
+     0.58  pg_00130  Pseudo-Types
+     0.54  pg_00249  domains Columns
+     0.53  pg_00125  Time Zones
+N How do I update rows in one table using values from another table?
+     0.47  pg_00673  UPDATE - Description
+     0.44  pg_00674  UPDATE - Description
+     0.39  pg_00189  FDW Routines for Updating Foreign Tables
+K declarative partitioning
+     0.65  pg_00154  Partitioning Using Inheritance
+     0.58  pg_00155  Partitioning Using Inheritance - Example
+     0.57  pg_00151  Overview
+K EXPLAIN ANALYZE
+     0.45  pg_00377  EXPLAIN ANALYZE
+     0.35  pg_00489  ANALYZE - Notes
+     0.34  pg_00488  ANALYZE - Notes
+K VACUUM autovacuum
+     0.53  pg_00330  Recovering Disk Space
+     0.51  pg_00098  Automatic Vacuuming
+     0.49  pg_00097  Automatic Vacuuming
+K column statistics planner
+     0.51  pg_00525  CREATE STATISTICS - Notes
+     0.43  pg_00381  Multivariate MCV Lists
+     0.39  pg_00087  Planner Method Configuration
+K transaction isolation levels
+     0.63  pg_00355  Repeatable Read Isolation Level
+     0.62  pg_00104  Statement Behavior
+     0.47  pg_00574  LOCK - Parameters
+K CREATE VIEW
+     0.44  pg_00258  view_column_usage Columns
+     0.44  pg_00259  view_table_usage Columns
+     0.36  pg_00544  CREATE VIEW - Parameters
+K full text search tsvector
+     0.51  pg_00752  Gathering Document Statistics
+     0.49  pg_00751  Manipulating Documents
+     0.41  pg_00749  Introduction
+K row level security
+     0.49  pg_00149  Row Security Policies
+     0.42  pg_00693  Rules and Privileges
+     0.41  mdn_00360  Description
+P My query is slow because it scans the whole table, how can I speed up lookups?
+     0.51  pg_00236  Introduction
+     0.47  pg_00188  FDW Routines for Scanning Foreign Tables
+     0.45  pg_00199  Foreign Data Wrapper Query Planning
+P How do I restore a dump file I made earlier?
+     0.52  pg_00026  Restoring the Dump
+     0.51  ghd_00006  Requesting an archive of your personal account's data
+     0.45  pgit_00233  Deleting a commit
+P Is there a way to store a list of values in a single column?
+     0.46  pg_00136  Table Basics
+     0.42  py_00761  Lists
+     0.40  py_00695  Tuples and Sequences
+P How can I see how far along a long index build is?
+     0.50  pg_00349  CREATE INDEX Progress Reporting
+     0.40  pg_00377  EXPLAIN ANALYZE
+     0.40  pgit_00216  The Index
+P How do I get the total per group instead of every individual row?
+     0.44  pg_00456  The GROUP BY and HAVING Clauses
+     0.41  pg_00457  GROUPING SETS, CUBE, and ROLLUP
+     0.41  pg_00272  Sample Uses
+P What happens to old row versions after I delete data?
+     0.65  pg_00735  Heap-Only Tuples (HOT)
+     0.47  pg_00182  Extension Updates
+     0.44  pg_00516  Per-Command Policies
+P How can I make the database run some code automatically when a row is inserted?
+     0.42  pg_00164  Setting Callbacks
+     0.39  pg_00422  A PL/pgSQL Trigger Function
+     0.38  pg_00759  Visibility of Data Changes
+==================== webdev
+N How do I select an element in the DOM with JavaScript?
+     0.41  mdn_00259  Basic selectors
+     0.36  mdn_00512  Technical summary
+     0.36  mdn_00499  Technical summary
+N What is the difference between let, const and var?
+     0.52  mdn_00593  Constants
+     0.52  mdn_00792  Redeclarations
+     0.42  mdn_00800  Redeclarations
+N How do I make a web page layout responsive?
+     0.58  mdn_00017  Introducing responsive web design
+     0.52  mdn_00443  Using responsive images in HTML
+     0.50  mdn_00495  Viewport width and screen width
+N What is the difference between a child selector and a descendant selector in CSS?
+     0.72  mdn_00403  & nesting selector
+     0.67  mdn_00402  CSS selectors
+     0.66  mdn_00248  Child selectors
+N How do I center an element with CSS flexbox?
+     0.55  mdn_00217  The box alignment module
+     0.53  mdn_00233  Box alignment
+     0.51  mdn_00218  Flexbox and grid layout
+N How can I add an event listener to a button? [SKOR RENDAH]
+     0.39  mdn_00780  this in DOM event handlers
+     0.36  mdn_00031  Summary
+     0.34  py_00065  I can't get key bindings to work in Tkinter: why?
+N What do the HTTP status codes mean?
+     0.81  mdn_00582  HTTP response status codes
+     0.62  mdn_00579  451 Unavailable For Legal Reasons
+     0.55  py_00617  HTTPError
+N How do I validate a form before it is submitted?
+     0.42  mdn_00500  Speculation rules JSON representation
+     0.42  mdn_00442  Controlling the text of constraint violation
+     0.40  mdn_00024  Handling form submission
+N How does the CSS box model work?
+     0.56  mdn_00078  CSS syntax basics
+     0.53  mdn_00315  box-pack CSS property
+     0.52  mdn_00314  box-direction CSS property
+N How do I use promises and async await in JavaScript?
+     0.59  mdn_00768  Description
+     0.51  mdn_00789  await using with for await...of
+     0.48  mdn_00656  Return value
+K CSS grid template columns
+     0.66  mdn_00333  grid-auto-columns CSS property
+     0.55  mdn_00231  Positioning items by line number
+     0.53  mdn_00228  Nesting grids
+K cross-origin resource sharing CORS
+     0.75  mdn_00554  Description
+     0.47  mdn_00530  Preflighted requests and redirects
+     0.46  mdn_00559  Permissions-Policy: cross-origin-isolated directive
+K localStorage sessionStorage
+     0.51  mdn_00088  The data persists!
+     0.44  mdn_00528  Data storage
+     0.39  mdn_00181  Adding a personalized welcome message
+K semantic HTML elements
+     0.60  mdn_00463  <article> HTML article contents element
+     0.58  mdn_00502  <search> HTML generic search element
+     0.57  mdn_00481  Attributes
+K JavaScript closures
+     0.76  mdn_00592  Closures
+     0.55  mdn_00607  Functions
+     0.50  mdn_00084  Introducing asynchronous JavaScript
+K CSS specificity
+     0.63  mdn_00184  How do I derive one style from another?
+     0.60  mdn_00072  Summary
+     0.55  mdn_00402  CSS selectors
+K media queries breakpoints
+     0.49  mdn_00210  Including complex logic
+     0.48  mdn_00230  Redefining the grid using media queries
+     0.45  mdn_00282  Values
+K service workers caching
+     0.48  mdn_00763  Caching
+     0.47  mdn_00577  Caching
+     0.40  mdn_00521  Common caching patterns
+P How can I make text change color when the mouse is over it? [SUMBER BEDA]
+     0.43  py_00223  Attributes and Color
+     0.39  mdn_00400  Contrast Ratio
+     0.39  pgit_00275  color.*
+P My script runs before the page finishes loading and cannot find the element
+     0.51  mdn_00120  Handling JavaScript loading
+     0.40  mdn_00637  SyntaxError: Unexpected '#' used outside of class body
+     0.40  mdn_00293  Syntax
+P How do I keep data in the browser after the user closes the tab?
+     0.53  mdn_00088  The data persists!
+     0.51  mdn_00181  Adding a personalized welcome message
+     0.43  mdn_00466  Events
+P What is the way to run code only after a slow operation finishes?
+     0.64  mdn_00086  The trouble with long-running synchronous functions
+     0.47  py_00165  A homemade asyncio.sleep
+     0.46  py_00545  Writing control information
+P How do I make an image shrink on small screens?
+     0.46  mdn_00017  Introducing responsive web design
+     0.46  mdn_00196  Fitting replaced elements within their containers
+     0.43  mdn_00443  Using responsive images in HTML
+P How can I tell the browser which language and character set my page uses?
+     0.55  mdn_00527  The Accept-Language header
+     0.50  py_00581  Definitions
+     0.47  mdn_00280  Parameters
+P How do I stop my page from being displayed inside another website's frame?
+     0.51  mdn_00119  Handling embedded content
+     0.44  mdn_00558  Description
+     0.39  mdn_00538  Embedded frame syntax
+==================== software_eng
+N How do I undo my last commit in Git?
+     0.72  pgit_00228  Changing the Last Commit
+     0.65  pgit_00223  Squashing
+     0.64  ghd_00388  Removing a file that was added in an earlier commit
+N How do I create a new branch and switch to it?
+     0.72  pgit_00063  Switching Branches
+     0.63  pgit_00057  Branch Management
+     0.60  ghd_00242  About branches
+N How do I resolve a merge conflict?
+     0.72  pgit_00182  Merge Conflicts
+     0.70  pgit_00186  Checking Out Conflicts
+     0.67  pgit_00181  Advanced Merging
+N What is the difference between git merge and git rebase?
+     0.73  pgit_00072  Rebase vs. Merge
+     0.67  pgit_00064  Rebasing
+     0.66  pgit_00069  Rebase When You Rebase
+N How do I create a pull request on GitHub?
+     0.73  pgit_00161  Collaborating on the Pull Request
+     0.70  pgit_00160  Email Notifications
+     0.70  ghd_00230  Reviewing a pull request
+N How do I make Git ignore certain files?
+     0.56  pgit_00028  Removing Files
+     0.54  pgit_00045  Unmodifying a Modified File
+     0.54  pgit_00020  Checking the Status of Your Files
+N How can I see the history of changes to a file?
+     0.65  ghd_00395  Viewing the line-by-line revision history for a file
+     0.59  ghd_00104  About version control and Git
+     0.58  pgit_00241  Line Log Search
+N How do I set up SSH keys to connect to GitHub?
+     0.70  pgit_00139  SSH Access
+     0.64  ghd_00277  Prerequisites
+     0.62  pgit_00080  Git Daemon
+N How do I tag a release in Git?
+     0.73  pgit_00136  Tagging Your Releases
+     0.73  pgit_00037  Tagging
+     0.63  pgit_00039  Annotated Tags
+N How do I temporarily save my uncommitted changes without committing them?
+     0.64  ghd_00187  Commit frequently
+     0.59  pgit_00047  Unmodifying a Modified File with git restore
+     0.59  pgit_00045  Unmodifying a Modified File
+K git stash
+     0.71  pgit_00249  Creative Stashing
+     0.67  pgit_00247  Stashing and Cleaning
+     0.63  pgit_00248  Stashing Your Work
+K git cherry-pick
+     0.51  pgit_00207  Staging Patches
+     0.50  pgit_00055  Basic Merging
+     0.50  pgit_00218  The Workflow
+K GitHub Actions workflow
+     0.68  ghd_00171  Connecting merges to deployment
+     0.62  ghd_00270  Skipping and requesting checks for individual commits
+     0.62  pgit_00371  GitHub for macOS and Windows
+K gitignore patterns
+     0.46  pgit_00240  Git Grep
+     0.45  ghd_00353  CODEOWNERS syntax
+     0.43  pgit_00207  Staging Patches
+K git reset hard soft
+     0.65  pgit_00219  Step 3: Updating the Working Directory (--hard)
+     0.62  pgit_00221  Reset With a Path
+     0.55  pgit_00208  Staging Patches
+K branch protection rules
+     0.66  ghd_00302  Restrict who can push to matching branches
+     0.64  ghd_00309  About rulesets and protected branches
+     0.63  ghd_00324  Converting branch protection rules for a repository
+K git submodules
+     0.73  pgit_00259  Working on a Submodule
+     0.73  pgit_00266  Switching branches
+     0.71  pgit_00258  Working on a Submodule
+K forking a repository
+     0.75  ghd_00234  Converting a fork into a standalone repository
+     0.75  ghd_00236  Forking a repository
+     0.74  ghd_00235  Manually leaving the fork network
+P I committed a file with a password in it, how do I remove it from the history?
+     0.52  ghd_00388  Removing a file that was added in an earlier commit
+     0.46  ghd_00037  Updating your credentials via Keychain Access
+     0.44  pgit_00028  Removing Files
+P How can I bring one single commit from another branch into mine?
+     0.63  pgit_00065  The Basic Rebase
+     0.63  pgit_00114  Forked Public Project
+     0.62  ghd_00214  Merging a pull request
+P How do I let other people suggest changes to my project without giving them write access?
+     0.68  ghd_00008  About forking
+     0.58  pgit_00141  Forking Projects
+     0.54  ghd_00174  Commenting on changes
+P How do I run tests automatically every time I push code? [SUMBER BEDA]
+     0.44  mdn_00164  Selenium
+     0.44  py_00074  How do I test a Python program or component?
+     0.43  ghd_00230  Reviewing a pull request
+P What is the way to find which commit introduced a bug?
+     0.57  pgit_00049  Viewing the Commit History
+     0.56  pgit_00048  Viewing the Commit History
+     0.53  ghd_00395  Viewing the line-by-line revision history for a file
+P How can I change the message of a commit I already made?
+     0.69  pgit_00229  Changing the Last Commit
+     0.69  pgit_00283  Committing-Workflow Hooks
+     0.68  pgit_00232  Changing Multiple Commit Messages
+P How do I download a repository to my computer and keep it updated?
+     0.58  ghd_00330  About repositories
+     0.56  ghd_00332  Next steps
+     0.56  ghd_00084  Creating a repository

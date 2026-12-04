@@ -1,0 +1,100 @@
+{"id": "q_py_01", "domain": "python", "type": "natural", "text": "How do I define a function with default argument values in Python?"}
+{"id": "q_py_02", "domain": "python", "type": "natural", "text": "What is the difference between a list and a tuple in Python?"}
+{"id": "q_py_03", "domain": "python", "type": "natural", "text": "How can I read a text file line by line in Python?"}
+{"id": "q_py_04", "domain": "python", "type": "natural", "text": "How do I handle an exception and still run cleanup code afterwards?"}
+{"id": "q_py_05", "domain": "python", "type": "natural", "text": "How do I remove a file from the disk using Python?"}
+{"id": "q_py_06", "domain": "python", "type": "natural", "text": "Why does changing a list inside a function also change it outside?"}
+{"id": "q_py_07", "domain": "python", "type": "natural", "text": "How do I put variables inside a formatted string?"}
+{"id": "q_py_08", "domain": "python", "type": "natural", "text": "How can I copy a list so that changes do not affect the original?"}
+{"id": "q_py_09", "domain": "python", "type": "natural", "text": "How do I write unit tests for my Python code?"}
+{"id": "q_py_10", "domain": "python", "type": "natural", "text": "How do I parse command line arguments in a script?"}
+{"id": "q_py_11", "domain": "python", "type": "keyword", "text": "python slicing strings"}
+{"id": "q_py_12", "domain": "python", "type": "keyword", "text": "dictionary comprehension"}
+{"id": "q_py_13", "domain": "python", "type": "keyword", "text": "virtual environment venv"}
+{"id": "q_py_14", "domain": "python", "type": "keyword", "text": "list sort key function"}
+{"id": "q_py_15", "domain": "python", "type": "keyword", "text": "logging levels configuration"}
+{"id": "q_py_16", "domain": "python", "type": "keyword", "text": "generator yield"}
+{"id": "q_py_17", "domain": "python", "type": "keyword", "text": "floating point rounding error"}
+{"id": "q_py_18", "domain": "python", "type": "keyword", "text": "unicode encoding errors"}
+{"id": "q_py_19", "domain": "python", "type": "paraphrase", "text": "My script crashes when it opens a file with accents, how do I tell it which character set to use?"}
+{"id": "q_py_20", "domain": "python", "type": "paraphrase", "text": "How do I make a loop that keeps asking until the user types something valid?"}
+{"id": "q_py_21", "domain": "python", "type": "paraphrase", "text": "Is there a way to let a function accept any number of arguments?"}
+{"id": "q_py_22", "domain": "python", "type": "paraphrase", "text": "How can I measure how long a piece of code takes to run?"}
+{"id": "q_py_23", "domain": "python", "type": "paraphrase", "text": "I want my program to report what it is doing without putting print everywhere"}
+{"id": "q_py_24", "domain": "python", "type": "paraphrase", "text": "Is there a way to step through my program line by line to find a bug?"}
+{"id": "q_py_25", "domain": "python", "type": "paraphrase", "text": "Why can't I use a list as a key in a lookup table?"}
+{"id": "q_db_01", "domain": "database", "type": "natural", "text": "How do I create an index on a column in PostgreSQL?"}
+{"id": "q_db_02", "domain": "database", "type": "natural", "text": "What is the difference between INNER JOIN and LEFT JOIN?"}
+{"id": "q_db_03", "domain": "database", "type": "natural", "text": "How do I make several SQL statements succeed or fail together?"}
+{"id": "q_db_04", "domain": "database", "type": "natural", "text": "How can I limit the number of rows returned by a query?"}
+{"id": "q_db_05", "domain": "database", "type": "natural", "text": "How do I add a foreign key constraint to an existing table?"}
+{"id": "q_db_06", "domain": "database", "type": "natural", "text": "How do I back up a PostgreSQL database?"}
+{"id": "q_db_07", "domain": "database", "type": "natural", "text": "How do I give a user permission to read a table?"}
+{"id": "q_db_08", "domain": "database", "type": "natural", "text": "How can I see how PostgreSQL plans to run my query?"}
+{"id": "q_db_09", "domain": "database", "type": "natural", "text": "Which data types can store dates and times in PostgreSQL?"}
+{"id": "q_db_10", "domain": "database", "type": "natural", "text": "How do I update rows in one table using values from another table?"}
+{"id": "q_db_11", "domain": "database", "type": "keyword", "text": "declarative partitioning"}
+{"id": "q_db_12", "domain": "database", "type": "keyword", "text": "EXPLAIN ANALYZE"}
+{"id": "q_db_13", "domain": "database", "type": "keyword", "text": "VACUUM autovacuum"}
+{"id": "q_db_14", "domain": "database", "type": "keyword", "text": "column statistics planner"}
+{"id": "q_db_15", "domain": "database", "type": "keyword", "text": "transaction isolation levels"}
+{"id": "q_db_16", "domain": "database", "type": "keyword", "text": "CREATE VIEW"}
+{"id": "q_db_17", "domain": "database", "type": "keyword", "text": "full text search tsvector"}
+{"id": "q_db_18", "domain": "database", "type": "keyword", "text": "row level security"}
+{"id": "q_db_19", "domain": "database", "type": "paraphrase", "text": "My query is slow because it scans the whole table, how can I speed up lookups?"}
+{"id": "q_db_20", "domain": "database", "type": "paraphrase", "text": "How do I restore a dump file I made earlier?"}
+{"id": "q_db_21", "domain": "database", "type": "paraphrase", "text": "Is there a way to store a list of values in a single column?"}
+{"id": "q_db_22", "domain": "database", "type": "paraphrase", "text": "How can I see how far along a long index build is?"}
+{"id": "q_db_23", "domain": "database", "type": "paraphrase", "text": "How do I get the total per group instead of every individual row?"}
+{"id": "q_db_24", "domain": "database", "type": "paraphrase", "text": "What happens to old row versions after I delete data?"}
+{"id": "q_db_25", "domain": "database", "type": "paraphrase", "text": "How can I make the database run some code automatically when a row is inserted?"}
+{"id": "q_web_01", "domain": "webdev", "type": "natural", "text": "How do I select an element in the DOM with JavaScript?"}
+{"id": "q_web_02", "domain": "webdev", "type": "natural", "text": "What is the difference between let, const and var?"}
+{"id": "q_web_03", "domain": "webdev", "type": "natural", "text": "How do I make a web page layout responsive?"}
+{"id": "q_web_04", "domain": "webdev", "type": "natural", "text": "What is the difference between a child selector and a descendant selector in CSS?"}
+{"id": "q_web_05", "domain": "webdev", "type": "natural", "text": "How do I center an element with CSS flexbox?"}
+{"id": "q_web_06", "domain": "webdev", "type": "natural", "text": "How can I add an event listener to a button?"}
+{"id": "q_web_07", "domain": "webdev", "type": "natural", "text": "What do the HTTP status codes mean?"}
+{"id": "q_web_08", "domain": "webdev", "type": "natural", "text": "How do I validate a form before it is submitted?"}
+{"id": "q_web_09", "domain": "webdev", "type": "natural", "text": "How does the CSS box model work?"}
+{"id": "q_web_10", "domain": "webdev", "type": "natural", "text": "How do I use promises and async await in JavaScript?"}
+{"id": "q_web_11", "domain": "webdev", "type": "keyword", "text": "CSS grid template columns"}
+{"id": "q_web_12", "domain": "webdev", "type": "keyword", "text": "cross-origin resource sharing CORS"}
+{"id": "q_web_13", "domain": "webdev", "type": "keyword", "text": "localStorage sessionStorage"}
+{"id": "q_web_14", "domain": "webdev", "type": "keyword", "text": "semantic HTML elements"}
+{"id": "q_web_15", "domain": "webdev", "type": "keyword", "text": "JavaScript closures"}
+{"id": "q_web_16", "domain": "webdev", "type": "keyword", "text": "CSS specificity"}
+{"id": "q_web_17", "domain": "webdev", "type": "keyword", "text": "media queries breakpoints"}
+{"id": "q_web_18", "domain": "webdev", "type": "keyword", "text": "service workers caching"}
+{"id": "q_web_19", "domain": "webdev", "type": "paraphrase", "text": "How can I make text change color when the mouse is over it?"}
+{"id": "q_web_20", "domain": "webdev", "type": "paraphrase", "text": "My script runs before the page finishes loading and cannot find the element"}
+{"id": "q_web_21", "domain": "webdev", "type": "paraphrase", "text": "How do I keep data in the browser after the user closes the tab?"}
+{"id": "q_web_22", "domain": "webdev", "type": "paraphrase", "text": "What is the way to run code only after a slow operation finishes?"}
+{"id": "q_web_23", "domain": "webdev", "type": "paraphrase", "text": "How do I make an image shrink on small screens?"}
+{"id": "q_web_24", "domain": "webdev", "type": "paraphrase", "text": "How can I tell the browser which language and character set my page uses?"}
+{"id": "q_web_25", "domain": "webdev", "type": "paraphrase", "text": "How do I stop my page from being displayed inside another website's frame?"}
+{"id": "q_se_01", "domain": "software_eng", "type": "natural", "text": "How do I undo my last commit in Git?"}
+{"id": "q_se_02", "domain": "software_eng", "type": "natural", "text": "How do I create a new branch and switch to it?"}
+{"id": "q_se_03", "domain": "software_eng", "type": "natural", "text": "How do I resolve a merge conflict?"}
+{"id": "q_se_04", "domain": "software_eng", "type": "natural", "text": "What is the difference between git merge and git rebase?"}
+{"id": "q_se_05", "domain": "software_eng", "type": "natural", "text": "How do I create a pull request on GitHub?"}
+{"id": "q_se_06", "domain": "software_eng", "type": "natural", "text": "How do I make Git ignore certain files?"}
+{"id": "q_se_07", "domain": "software_eng", "type": "natural", "text": "How can I see the history of changes to a file?"}
+{"id": "q_se_08", "domain": "software_eng", "type": "natural", "text": "How do I set up SSH keys to connect to GitHub?"}
+{"id": "q_se_09", "domain": "software_eng", "type": "natural", "text": "How do I tag a release in Git?"}
+{"id": "q_se_10", "domain": "software_eng", "type": "natural", "text": "How do I temporarily save my uncommitted changes without committing them?"}
+{"id": "q_se_11", "domain": "software_eng", "type": "keyword", "text": "git stash"}
+{"id": "q_se_12", "domain": "software_eng", "type": "keyword", "text": "git cherry-pick"}
+{"id": "q_se_13", "domain": "software_eng", "type": "keyword", "text": "GitHub Actions workflow"}
+{"id": "q_se_14", "domain": "software_eng", "type": "keyword", "text": "gitignore patterns"}
+{"id": "q_se_15", "domain": "software_eng", "type": "keyword", "text": "git reset hard soft"}
+{"id": "q_se_16", "domain": "software_eng", "type": "keyword", "text": "branch protection rules"}
+{"id": "q_se_17", "domain": "software_eng", "type": "keyword", "text": "git submodules"}
+{"id": "q_se_18", "domain": "software_eng", "type": "keyword", "text": "forking a repository"}
+{"id": "q_se_19", "domain": "software_eng", "type": "paraphrase", "text": "I committed a file with a password in it, how do I remove it from the history?"}
+{"id": "q_se_20", "domain": "software_eng", "type": "paraphrase", "text": "How can I bring one single commit from another branch into mine?"}
+{"id": "q_se_21", "domain": "software_eng", "type": "paraphrase", "text": "How do I let other people suggest changes to my project without giving them write access?"}
+{"id": "q_se_22", "domain": "software_eng", "type": "paraphrase", "text": "How do I run tests automatically every time I push code?"}
+{"id": "q_se_23", "domain": "software_eng", "type": "paraphrase", "text": "What is the way to find which commit introduced a bug?"}
+{"id": "q_se_24", "domain": "software_eng", "type": "paraphrase", "text": "How can I change the message of a commit I already made?"}
+{"id": "q_se_25", "domain": "software_eng", "type": "paraphrase", "text": "How do I download a repository to my computer and keep it updated?"}

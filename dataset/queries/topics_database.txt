@@ -1,0 +1,697 @@
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/amcheck.html | 6 passage
+    - amcheck — tools to verify table and index consistency
+    - Functions
+    - Using amcheck Effectively
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/app-createuser.html | 2 passage
+    - createuser
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/app-dropdb.html | 1 passage
+    - dropdb
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/app-dropuser.html | 1 passage
+    - dropuser
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/app-initdb.html | 2 passage
+    - initdb
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/app-pg-ctl.html | 1 passage
+    - pg_ctl
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/app-pg-dumpall.html | 1 passage
+    - pg_dumpall
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/app-pg-isready.html | 2 passage
+    - pg_isready
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/app-pgbasebackup.html | 4 passage
+    - pg_basebackup
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/app-pgcreatesubscriber.html | 2 passage
+    - pg_createsubscriber
+    - Prerequisites
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/app-pgdump.html | 8 passage
+    - pg_dump
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/app-pgreceivewal.html | 1 passage
+    - Exit Status
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/app-pgrecvlogical.html | 1 passage
+    - pg_recvlogical
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/app-pgresetwal.html | 3 passage
+    - pg_resetwal
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/app-pgrestore.html | 2 passage
+    - pg_restore
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/app-pgrewind.html | 2 passage
+    - Warning: Failures While Rewinding
+    - How It Works
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/app-pgverifybackup.html | 1 passage
+    - pg_verifybackup
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/app-pgwalsummary.html | 1 passage
+    - pg_walsummary
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/app-postgres.html | 3 passage
+    - Semi-Internal Options
+    - Options for Single-User Mode
+    - Single-User Mode
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/app-psql.html | 18 passage
+    - psql
+    - Meta-Commands
+    - Variables
+    - Prompting
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/app-reindexdb.html | 2 passage
+    - reindexdb
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/app-vacuumdb.html | 1 passage
+    - vacuumdb
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/archive-modules.html | 2 passage
+    - Check Callback
+    - Archive Callback
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/arrays.html | 5 passage
+    - Accessing Arrays
+    - Modifying Arrays
+    - Array Input and Output Syntax
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/auto-explain.html | 2 passage
+    - auto_explain — log execution plans of slow queries
+    - Configuration Parameters
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/backup-manifest-format.html | 1 passage
+    - Backup Manifest WAL Range Object
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/backup.html | 9 passage
+    - Restoring the Dump
+    - File System Level Backup
+    - Setting Up WAL Archiving
+    - Making an Incremental Backup
+    - Backing Up the Data Directory
+    - Recovering Using a Continuous Archive Backup
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/basebackup-to-shell.html | 1 passage
+    - basebackup_to_shell — example "shell" pg_basebackup module
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/basic-archive.html | 1 passage
+    - Configuration Parameters
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/bgworker.html | 1 passage
+    - Background Worker Processes
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/bki.html | 6 passage
+    - System Catalog Declarations and Initial Contents
+    - OID Assignment
+    - OID Reference Lookup
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/bloom.html | 1 passage
+    - bloom — bloom filter index access method
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/brin.html | 1 passage
+    - Extensibility
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/btree.html | 4 passage
+    - Behavior of B-Tree Operator Classes
+    - B-Tree Support Functions
+    - Bottom-up Index Deletion
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/bug-reporting.html | 4 passage
+    - Bug Reporting Guidelines
+    - Identifying Bugs
+    - What to Report
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/charset.html | 3 passage
+    - Language Tag
+    - Concepts
+    - Nondeterministic Collations
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/citext.html | 1 passage
+    - String Comparison Behavior
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/client-authentication.html | 10 passage
+    - The pg_hba.conf File
+    - User Name Maps
+    - Password Authentication
+    - SSPI Authentication
+    - Ident Authentication
+    - LDAP Authentication
+    - Authentication Problems
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/contrib-spi.html | 1 passage
+    - moddatetime — Functions for Tracking Last Modification Time
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/cube.html | 3 passage
+    - Cube Operators
+    - Cube Functions
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/custom-scan.html | 1 passage
+    - Custom Scan Execution Callbacks
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/datatype-json.html | 2 passage
+    - Designing JSON Documents
+    - jsonpath Accessors
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/datatype.html | 12 passage
+    - Arbitrary Precision Numbers
+    - Character Types
+    - Binary Data Types
+    - bytea Escape Format
+    - bytea Output Escaped Octets
+    - Time Zones
+    - Implementation Details
+    - inet vs. cidr
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/datetime-appendix.html | 1 passage
+    - Julian Dates
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/dblink.html | 3 passage
+    - dblink_connect_u
+    - Return Value
+    - Arguments
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/ddl.html | 21 passage
+    - Table Basics
+    - Primary Keys
+    - Foreign Keys
+    - System Columns
+    - Application Time Example
+    - Temporal Foreign Key Example
+    - System Time
+    - Adding a Column
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/ecpg.html | 18 passage
+    - ECPG — Embedded SQL in C
+    - The numeric Type
+    - Valid Input Formats for PGTYPEStimestamp_from_asc
+    - Retrieving a Result Set Using an SQLDA
+    - A Sample Application Using SQLDA
+    - Setting Callbacks
+    - sqlca
+    - SQLSTATE vs. SQLCODE
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/event-triggers.html | 2 passage
+    - Event Triggers in Aborted Transactions
+    - Creating Event Triggers
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/extend.html | 11 passage
+    - Packaging Related Objects into an Extension
+    - Extension Files
+    - Extension Relocatability
+    - Extension Updates
+    - Installing Extensions Using Update Scripts
+    - Security Considerations for Extensions
+    - Extension Building Infrastructure
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/fdwhandler.html | 13 passage
+    - FDW Routines for Scanning Foreign Tables
+    - FDW Routines for Updating Foreign Tables
+    - FDW Routines for TRUNCATE
+    - FDW Routines for Parallel Execution
+    - Foreign Data Wrapper Query Planning
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/features.html | 3 passage
+    - SQL Conformance
+    - Restriction of XQuery to XPath
+    - Restriction of XPath to 1.0
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/fuzzystrmatch.html | 1 passage
+    - Levenshtein
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/generic-wal.html | 1 passage
+    - Generic WAL Records
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/geqo.html | 2 passage
+    - Query Handling as a Complex Optimization Problem
+    - Generating Possible Plans with GEQO
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/gin.html | 3 passage
+    - Extensibility
+    - GIN Tips and Tricks
+    - Limitations
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/gist.html | 2 passage
+    - Extensibility
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/high-availability.html | 15 passage
+    - Comparison of Different Solutions
+    - Synchronous Replication
+    - Multiple Synchronous Standbys
+    - Read-Your-Writes Consistency
+    - User's Overview
+    - Handling Query Conflicts
+    - Administrator's Overview
+    - Caveats
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/indexam.html | 8 passage
+    - Basic API Structure for Indexes
+    - Index Access Method Functions
+    - Index Scanning
+    - Index Locking Considerations
+    - Index Cost Estimation Functions
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/indexes.html | 3 passage
+    - Indexes and ORDER BY
+    - Combining Multiple Indexes
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/information-schema.html | 20 passage
+    - attributes Columns
+    - check_constraints
+    - column_privileges Columns
+    - columns Columns
+    - constraint_table_usage Columns
+    - data_type_privileges
+    - data_type_privileges Columns
+    - domain_udt_usage Columns
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/installation.html | 12 passage
+    - Installation Locations
+    - PostgreSQL Features
+    - Build Process Details
+    - Developer Options
+    - configure Environment Variables
+    - Build
+    - Anti-Features
+    - Supported Platforms
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/intagg.html | 1 passage
+    - Sample Uses
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/intarray.html | 2 passage
+    - intarray — manipulate arrays of integers
+    - intarray Operators
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/isn.html | 4 passage
+    - isn Data Types
+    - Casts
+    - isn Functions
+    - Configuration Parameters
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/largeobjects.html | 3 passage
+    - Importing a Large Object
+    - Exporting a Large Object
+    - Seeking in a Large Object
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/libpq-fastpath.html | 1 passage
+    - libpq Fast-Path Interface Removed
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/libpq.html | 27 passage
+    - Database Connection Control Functions
+    - Parameter Key Words
+    - Connection Status Functions
+    - Main Functions
+    - Retrieving Query Result Information
+    - Functions Associated with Pipeline Mode
+    - Functions for Sending Cancel Requests
+    - Obsolete Functions for COPY
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/lo.html | 1 passage
+    - Rationale
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/logical-replication.html | 11 passage
+    - Logical Replication Slot Management
+    - Examples: Deferred Logical Replication Slot Creation
+    - Logical Replication Failover
+    - Warning: Combining Column Lists from Multiple Publications
+    - Restrictions
+    - Monitoring
+    - Security
+    - Steps to Upgrade a Cascaded Logical Replication Cluster
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/logicaldecoding.html | 4 passage
+    - Logical Decoding Examples
+    - Replication Slots
+    - pgoutput — Standard Logical Decoding Output Plugin
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/ltree.html | 3 passage
+    - Operators and Functions
+    - ltree Functions
+    - Indexes
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/maintenance.html | 5 passage
+    - Recovering Disk Space
+    - Preventing Transaction ID Wraparound Failures
+    - Log File Maintenance
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/managing-databases.html | 2 passage
+    - Template Databases
+    - Tablespaces
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/monitoring.html | 18 passage
+    - Standard Unix Tools
+    - pg_stat_wal_receiver View
+    - pg_stat_ssl
+    - pg_stat_io View
+    - pg_stat_database View
+    - pg_stat_database_conflicts View
+    - pg_stat_user_functions View
+    - pg_stat_slru
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/mvcc.html | 6 passage
+    - Repeatable Read Isolation Level
+    - Table-Level Lock Modes
+    - Warning: Serializable Transactions and Data Replication
+    - Serialization Failure Handling
+    - Locking and Indexes
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/nls.html | 1 passage
+    - Creating and Maintaining Message Catalogs
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/oauth-validators.html | 4 passage
+    - Validator Responsibilities
+    - General Coding Guidelines
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/oid2name.html | 1 passage
+    - oid2name
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/overview.html | 6 passage
+    - The Path of a Query
+    - Transformation Process
+    - Generating Possible Plans
+    - Executor
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/parallel-query.html | 5 passage
+    - How Parallel Query Works
+    - Parallel Scans
+    - Parallel Joins
+    - Parallel Safety
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/passwordcheck.html | 1 passage
+    - Configuration Parameters
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/performance-tips.html | 10 passage
+    - EXPLAIN Basics
+    - EXPLAIN ANALYZE
+    - Single-Column Statistics
+    - Functional Dependencies
+    - Multivariate MCV Lists
+    - Controlling the Planner with Explicit JOIN Clauses
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/pgbench.html | 7 passage
+    - Benchmarking Options
+    - pgbench Functions
+    - Per-Statement Report
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/pgbuffercache.html | 1 passage
+    - pg_buffercache — inspect PostgreSQL buffer cache state
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/pgcrypto.html | 1 passage
+    - Options for PGP Functions
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/pglogicalinspect.html | 1 passage
+    - pg_logicalinspect — logical decoding components inspection
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/pgoverexplain.html | 2 passage
+    - EXPLAIN (DEBUG)
+    - EXPLAIN (RANGE_TABLE)
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/pgplanadvice.html | 7 passage
+    - Getting Started
+    - How It Works
+    - Join Method Advice
+    - Semijoin Uniqueness Advice
+    - Advice Feedback
+    - Limitations
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/pgprewarm.html | 1 passage
+    - Functions
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/pgstashadvice.html | 1 passage
+    - pg_stash_advice — store and automatically apply plan advice
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/pgstatstatements.html | 2 passage
+    - pg_stat_statements Columns
+    - Configuration Parameters
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/pgtesttiming.html | 2 passage
+    - Interpreting Results
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/pgtrgm.html | 3 passage
+    - pg_trgm Operators
+    - Index Support
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/pgupgrade.html | 7 passage
+    - pg_upgrade
+    - Prepare for standby server upgrades
+    - Run pg_upgrade
+    - Delete old cluster
+    - Reverting to old cluster
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/pgwaldump.html | 1 passage
+    - pg_waldump
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/plperl.html | 4 passage
+    - PL/Perl Functions and Arguments
+    - Database Access from PL/Perl
+    - Utility Functions in PL/Perl
+    - Trusted and Untrusted PL/Perl
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/plpgsql.html | 19 passage
+    - Advantages of Using PL/pgSQL
+    - Copying Types
+    - Row Types
+    - Executing Dynamic Commands
+    - Available Diagnostics Items
+    - Returning from a Procedure
+    - Calling a Procedure
+    - Trapping Errors
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/plpython.html | 3 passage
+    - PL/Python Functions
+    - Data Type Mapping
+    - Arrays, Lists
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/pltcl.html | 2 passage
+    - Database Access from PL/Tcl
+    - Trigger Functions in PL/Tcl
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/postgres-fdw.html | 6 passage
+    - Cost Estimation Options
+    - Asynchronous Execution Options
+    - Updatability Options
+    - Remote Query Execution Environment
+    - Configuration Parameters
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/protocol.html | 13 passage
+    - Start-up
+    - Simple Query
+    - SASL Authentication Message Flow
+    - Streaming Replication Protocol
+    - Message Data Types
+    - Message Formats
+    - Logical Replication Message Formats
+    - Summary of Changes since Protocol 2.0
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/queries.html | 10 passage
+    - The FROM Clause
+    - Join Types
+    - The GROUP BY and HAVING Clauses
+    - GROUPING SETS, CUBE, and ROLLUP
+    - Select Lists
+    - DISTINCT
+    - Combining Queries (UNION, INTERSECT, EXCEPT)
+    - Sorting Rows (ORDER BY)
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/rangetypes.html | 3 passage
+    - Range Types
+    - Constructing Ranges and Multiranges
+    - Indexing
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/regress.html | 3 passage
+    - Additional Test Suites
+    - TAP Tests
+    - Coverage with Autoconf and Make
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/replication-origins.html | 1 passage
+    - Replication Progress Tracking
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/resources.html | 1 passage
+    - Further Information
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/rowtypes.html | 1 passage
+    - Constructing Composite Values
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/rules.html | 12 passage
+    - The Query Tree
+    - How SELECT Rules Work
+    - View Rules in Non-SELECT Statements
+    - The Power of Views in PostgreSQL
+    - Updating a View
+    - Materialized Views
+    - How Update Rules Work
+    - Cooperation with Views
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/runtime-config.html | 51 passage
+    - Parameter Names and Values
+    - Parameter Interaction via SQL
+    - Connection Settings
+    - TCP Settings
+    - Authentication
+    - SSL
+    - Memory
+    - Background Writer
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/runtime.html | 8 passage
+    - NFS
+    - Shared Memory and Semaphores
+    - System V IPC Parameters
+    - Shutting Down the Server
+    - Upgrading Data via pg_dumpall
+    - Encryption Options
+    - Basic Setup
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/seg.html | 2 passage
+    - seg — a datatype for line segments or floating point intervals
+    - Credits
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/source.html | 6 passage
+    - Formatting
+    - Reporting Errors Within the Server
+    - Use of Quotes
+    - Avoid Passive Voice
+    - Assembling Error Messages
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/spgist.html | 4 passage
+    - Extensibility
+    - All-the-Same Inner Tuples
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/spi.html | 14 passage
+    - Arguments
+    - Return Value
+    - SPI_prepare_params
+    - SPI_execute_plan_extended
+    - SPI_execute_plan_with_paramlist
+    - SPI_register_trigger_data
+    - Memory Management
+    - SPI_modifytuple
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-alteraggregate.html | 1 passage
+    - ALTER AGGREGATE
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-alterdomain.html | 2 passage
+    - ALTER DOMAIN
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-alterforeigndatawrapper.html | 1 passage
+    - ALTER FOREIGN DATA WRAPPER
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-alterforeigntable.html | 1 passage
+    - ALTER FOREIGN TABLE
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-altergroup.html | 1 passage
+    - ALTER GROUP
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-alteropfamily.html | 1 passage
+    - ALTER OPERATOR FAMILY
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-alterpolicy.html | 1 passage
+    - ALTER POLICY
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-alterprocedure.html | 1 passage
+    - ALTER PROCEDURE
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-alterpublication.html | 1 passage
+    - ALTER PUBLICATION
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-alterrole.html | 1 passage
+    - ALTER ROLE
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-altersequence.html | 1 passage
+    - ALTER SEQUENCE
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-altersubscription.html | 1 passage
+    - ALTER SUBSCRIPTION
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-altertable.html | 5 passage
+    - ALTER TABLE
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-altertsconfig.html | 1 passage
+    - ALTER TEXT SEARCH CONFIGURATION
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-altertype.html | 1 passage
+    - ALTER TYPE
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-alterusermapping.html | 1 passage
+    - ALTER USER MAPPING
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-analyze.html | 2 passage
+    - ANALYZE
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-call.html | 1 passage
+    - CALL
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-checkpoint.html | 1 passage
+    - CHECKPOINT
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-comment.html | 1 passage
+    - COMMENT
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-copy.html | 3 passage
+    - COPY
+    - File Trailer
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-createaggregate.html | 2 passage
+    - CREATE AGGREGATE
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-createdatabase.html | 4 passage
+    - CREATE DATABASE
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-createextension.html | 2 passage
+    - CREATE EXTENSION
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-createfunction.html | 6 passage
+    - CREATE FUNCTION
+    - Overloading
+    - Writing SECURITY DEFINER Functions Safely
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-createindex.html | 2 passage
+    - Building Indexes Concurrently
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-createlanguage.html | 1 passage
+    - CREATE LANGUAGE
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-creatematerializedview.html | 1 passage
+    - CREATE MATERIALIZED VIEW
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-createopfamily.html | 1 passage
+    - CREATE OPERATOR FAMILY
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-createpolicy.html | 2 passage
+    - CREATE POLICY
+    - Per-Command Policies
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-createpublication.html | 2 passage
+    - CREATE PUBLICATION
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-createrole.html | 3 passage
+    - CREATE ROLE
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-createschema.html | 1 passage
+    - CREATE SCHEMA
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-createserver.html | 1 passage
+    - CREATE SERVER
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-createstatistics.html | 2 passage
+    - CREATE STATISTICS
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-createsubscription.html | 6 passage
+    - CREATE SUBSCRIPTION
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-createtable.html | 7 passage
+    - CREATE TABLE
+    - Non-Deferred Uniqueness Constraints
+    - NULL Constraint
+    - Multiple Identity Columns
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-createtrigger.html | 1 passage
+    - CREATE TRIGGER
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-createtype.html | 3 passage
+    - Array Types
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-createusermapping.html | 1 passage
+    - CREATE USER MAPPING
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-createview.html | 2 passage
+    - CREATE VIEW
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-declare.html | 3 passage
+    - DECLARE
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-drop-owned.html | 1 passage
+    - DROP OWNED
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-dropeventtrigger.html | 1 passage
+    - DROP EVENT TRIGGER
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-droplanguage.html | 1 passage
+    - DROP LANGUAGE
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-dropopclass.html | 1 passage
+    - DROP OPERATOR CLASS
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-dropopfamily.html | 1 passage
+    - DROP OPERATOR FAMILY
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-dropprocedure.html | 1 passage
+    - DROP PROCEDURE
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-dropschema.html | 2 passage
+    - DROP SCHEMA
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-droptransform.html | 1 passage
+    - DROP TRANSFORM
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-fetch.html | 1 passage
+    - FETCH
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-grant.html | 2 passage
+    - GRANT on Roles
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-insert.html | 7 passage
+    - INSERT
+    - Inserting
+    - ON CONFLICT Clause
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-lock.html | 1 passage
+    - LOCK
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-merge.html | 3 passage
+    - MERGE
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-notify.html | 1 passage
+    - NOTIFY
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-prepare-transaction.html | 1 passage
+    - PREPARE TRANSACTION
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-reassign-owned.html | 1 passage
+    - REASSIGN OWNED
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-reindex.html | 3 passage
+    - REINDEX
+    - Rebuilding Indexes Concurrently
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-revoke.html | 1 passage
+    - REVOKE
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-select.html | 11 passage
+    - WITH
+    - WITH Clause
+    - FROM Clause
+    - SELECT List
+    - DISTINCT Clause
+    - EXCEPT Clause
+    - The Locking Clause
+    - Empty SELECT Lists
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-set-constraints.html | 2 passage
+    - SET CONSTRAINTS
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-set-transaction.html | 1 passage
+    - SET TRANSACTION
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-set.html | 2 passage
+    - SET
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-show.html | 1 passage
+    - SHOW
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-syntax.html | 7 passage
+    - Identifiers and Key Words
+    - Operators
+    - Special Characters
+    - Operator Precedence
+    - Window Function Calls
+    - Collation Expressions
+    - Array Constructors
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-truncate.html | 2 passage
+    - TRUNCATE
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-update.html | 2 passage
+    - UPDATE
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/sql-wait.html | 3 passage
+    - WAIT
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/storage.html | 5 passage
+    - The Initialization Fork
+    - PageHeaderData Layout
+    - HeapTupleHeaderData Layout
+    - Heap-Only Tuples (HOT)
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/tablefunc.html | 2 passage
+    - crosstab(text, text)
+    - connectby Parameters
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/tablesample-method.html | 3 passage
+    - Writing a Table Sampling Method
+    - Sampling Method Support Functions
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/tcn.html | 1 passage
+    - tcn — a trigger function to notify listeners of changes to table content
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/textsearch.html | 10 passage
+    - Highlighting Results
+    - Manipulating Documents
+    - Gathering Document Statistics
+    - Dictionaries
+    - Stop Words
+    - Simple Dictionary
+    - Thesaurus Dictionary
+    - Ispell Dictionary
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/triggers.html | 3 passage
+    - Visibility of Data Changes
+    - Writing Trigger Functions in C
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/tsm-system-time.html | 1 passage
+    - tsm_system_time — the SYSTEM_TIME sampling method for TABLESAMPLE
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/tutorial-advanced.html | 2 passage
+    - Transactions
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/tutorial-sql.html | 1 passage
+    - Joins Between Tables
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/tutorial-start.html | 1 passage
+    - Installation
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/typeconv.html | 7 passage
+    - Operators
+    - Operator Type Resolution
+    - Function Type Resolution
+    - UNION, CASE, and Related Constructs
+    - Type Resolution for UNION, CASE, and Related Constructs
+    - SELECT Output Columns
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/unaccent.html | 1 passage
+    - Configuration
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/user-manag.html | 4 passage
+    - Database Roles
+    - Role Attributes
+    - Role Membership
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/uuid-ossp.html | 1 passage
+    - Functions for UUID Generation
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/wal.html | 7 passage
+    - Reliability
+    - Write-Ahead Logging (WAL)
+    - Asynchronous Commit
+    - WAL Configuration
+    - WAL Internals
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/xaggr.html | 3 passage
+    - User-Defined Aggregates
+    - Support Functions for Aggregates
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/xfunc.html | 7 passage
+    - Query Language (SQL) Functions
+    - SQL Functions on Composite Types
+    - Base Types in C-Language Functions
+    - Major Versions
+    - Composite-Type Arguments
+    - Injection Points
+    - Function Optimization Information
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/xindex.html | 1 passage
+    - BRIN Support Functions
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/xml2.html | 2 passage
+    - xpath_table Parameters
+    - Multivalued Results
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/xoper.html | 3 passage
+    - COMMUTATOR
+    - NEGATOR
+    - HASHES
+PostgreSQL Documentation | https://www.postgresql.org/docs/current/xtypes.html | 2 passage
+    - User-Defined Types
+    - TOAST Considerations

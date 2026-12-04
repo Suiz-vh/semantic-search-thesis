@@ -1,0 +1,358 @@
+Python 3 Documentation | https://docs.python.org/3/faq/design.html | 31 passage
+    - Why does Python use indentation for grouping of statements?
+    - Why are floating-point calculations so inaccurate?
+    - Why are Python strings immutable?
+    - Why must 'self' be used explicitly in method definitions and calls?
+    - Why is join() a string method instead of a list or tuple method?
+    - How fast are exceptions?
+    - Why isn't there a switch or case statement in Python?
+    - Can't you emulate threads in the interpreter instead of relying on an OS-specific thread implementation?
+Python 3 Documentation | https://docs.python.org/3/faq/extending.html | 10 passage
+    - Can I create my own functions in C++?
+    - How can I execute arbitrary Python statements from C?
+    - How do I extract C values from a Python object?
+    - How do I call an object's method from C?
+    - How do I catch the output from PyErr_Print() (or anything that prints to stdout/stderr)?
+    - How do I access a module written in Python from C?
+    - How do I interface to C++ objects from Python?
+    - How do I debug an extension?
+Python 3 Documentation | https://docs.python.org/3/faq/general.html | 20 passage
+    - What is Python?
+    - What is the Python Software Foundation?
+    - Are there copyright restrictions on the use of Python?
+    - What is Python good for?
+    - How does the Python version numbering scheme work?
+    - How do I obtain a copy of the Python source?
+    - How do I get documentation on Python?
+    - Is there a newsgroup or mailing list devoted to Python?
+Python 3 Documentation | https://docs.python.org/3/faq/gui.html | 4 passage
+    - What GUI toolkits exist for Python?
+    - How do I freeze Tkinter applications?
+    - Can I have Tk events handled while waiting for I/O?
+    - I can't get key bindings to work in Tkinter: why?
+Python 3 Documentation | https://docs.python.org/3/faq/installed.html | 3 passage
+    - What is Python?
+    - Why is Python installed on my machine?
+    - Can I delete Python?
+Python 3 Documentation | https://docs.python.org/3/faq/library.html | 20 passage
+    - How do I find a module or application to perform task X?
+    - Where is the math.py (socket.py, regex.py, etc.) source file?
+    - How do I make a Python script executable on Unix?
+    - Is there a curses/termcap package for Python?
+    - How do I test a Python program or component?
+    - What kinds of global value mutation are thread-safe?
+    - Can't we get rid of the Global Interpreter Lock?
+    - How do I delete a file? (And other file questions...)
+Python 3 Documentation | https://docs.python.org/3/faq/programming.html | 54 passage
+    - Is there a source code-level debugger with breakpoints and single-stepping?
+    - How can I create a stand-alone binary from a Python script?
+    - Why am I getting an UnboundLocalError when the variable has a value?
+    - What are the rules for local and global variables in Python?
+    - Why do lambdas defined in a loop with different values all return the same result?
+    - How do I share global variables across modules?
+    - What are the "best practices" for using import in a module?
+    - Why are default values shared between objects?
+Python 3 Documentation | https://docs.python.org/3/faq/windows.html | 9 passage
+    - How do I run a Python program under Windows?
+    - Why does Python sometimes take so long to start?
+    - How can I embed Python into a Windows application?
+    - How do I keep editors from inserting tabs into my Python source?
+    - How do I solve the missing api-ms-win-crt-runtime-l1-1-0.dll error?
+Python 3 Documentation | https://docs.python.org/3/howto/a-conceptual-overview-of-asyncio.html | 15 passage
+    - A conceptual overview of :mod:!asyncio
+    - Event loop
+    - Asynchronous functions and coroutines
+    - Tasks
+    - Awaiting tasks
+    - Awaiting coroutines
+    - A conceptual overview part 2: the nuts and bolts
+    - The inner workings of coroutines
+Python 3 Documentation | https://docs.python.org/3/howto/abi3t-migration.html | 12 passage
+    - Migrating to Stable ABI for free threading (abi3t)
+    - Why not do this
+    - Prerequisites
+    - Setting up the build
+    - Module export hook
+    - Py_mod_create
+    - Associated PyModuleDef
+    - PyObject opaqueness
+Python 3 Documentation | https://docs.python.org/3/howto/annotations.html | 10 passage
+    - Accessing The Annotations Dict Of An Object In Python 3.10 And Newer
+    - Accessing The Annotations Dict Of An Object In Python 3.9 And Older
+    - Manually Un-Stringizing Stringized Annotations
+    - Best Practices For __annotations__ In Any Python Version
+    - __annotations__ Quirks
+Python 3 Documentation | https://docs.python.org/3/howto/argparse-optparse.html | 3 passage
+    - Migrating optparse code to argparse
+Python 3 Documentation | https://docs.python.org/3/howto/argparse.html | 13 passage
+    - Concepts
+    - The basics
+    - Introducing Positional arguments
+    - Introducing Optional arguments
+    - Combining Positional and Optional arguments
+    - Conflicting options
+    - Custom type converters
+Python 3 Documentation | https://docs.python.org/3/howto/cporting.html | 1 passage
+    - Porting Extension Modules to Python 3
+Python 3 Documentation | https://docs.python.org/3/howto/curses.html | 22 passage
+    - What is curses?
+    - The Python curses module
+    - Starting and ending a curses application
+    - Windows and Pads
+    - Displaying Text
+    - Attributes and Color
+    - User Input
+    - For More Information
+Python 3 Documentation | https://docs.python.org/3/howto/descriptor.html | 25 passage
+    - Descriptor Guide
+    - Simple example: A descriptor that returns a constant
+    - Dynamic lookups
+    - Managed attributes
+    - Customized names
+    - Closing thoughts
+    - Validator class
+    - Custom validators
+Python 3 Documentation | https://docs.python.org/3/howto/enum.html | 19 passage
+    - Enum HOWTO
+    - Duplicating enum members and values
+    - Allowed members and attributes of enumerations
+    - Restricted Enum subclassing
+    - Pickling
+    - Functional API
+    - IntFlag
+    - Flag
+Python 3 Documentation | https://docs.python.org/3/howto/free-threading-extensions.html | 16 passage
+    - Module Initialization
+    - Single-Phase Initialization
+    - General API Guidelines
+    - Borrowed References
+    - Thread State and GIL APIs
+    - Protecting Internal Extension State
+    - Critical Sections
+    - What Are Critical Sections?
+Python 3 Documentation | https://docs.python.org/3/howto/free-threading-python.html | 16 passage
+    - Python support for free threading
+    - Installation
+    - Identifying free-threaded Python
+    - The global interpreter lock in free-threaded Python
+    - Thread safety
+    - Immortalization
+    - Single-threaded performance
+    - Context variables
+Python 3 Documentation | https://docs.python.org/3/howto/functional.html | 35 passage
+    - Functional Programming HOWTO
+    - Formal provability
+    - Modularity
+    - Ease of debugging and testing
+    - Composability
+    - Iterators
+    - Data Types That Support Iterators
+    - Generator expressions and list comprehensions
+Python 3 Documentation | https://docs.python.org/3/howto/gdb_helpers.html | 6 passage
+    - Debugging C API extensions and CPython Internals with GDB
+    - Prerequisites
+    - Setup with Python built from source
+    - Setup for Python from a Linux distro
+    - Using the Debug build and Development mode
+    - Pretty-printers
+Python 3 Documentation | https://docs.python.org/3/howto/instrumentation.html | 4 passage
+    - Instrumenting CPython with DTrace and SystemTap
+    - Enabling the static markers
+    - Static SystemTap markers
+    - C Entry Points
+Python 3 Documentation | https://docs.python.org/3/howto/ipaddress.html | 7 passage
+    - A Note on IP Versions
+    - IP Host Addresses
+    - Defining Networks
+    - Host Interfaces
+    - Inspecting Address/Network/Interface Objects
+    - Getting more detail when instance creation fails
+Python 3 Documentation | https://docs.python.org/3/howto/isolating-extensions.html | 17 passage
+    - Background
+    - Enter Per-Module State
+    - Isolated Module Objects
+    - Surprising Edge Cases
+    - Managing Global State
+    - Managing Per-Module State
+    - Opt-Out: Limiting to One Module Object per Process
+    - Heap Types
+Python 3 Documentation | https://docs.python.org/3/howto/logging-cookbook.html | 68 passage
+    - Using logging in multiple modules
+    - Multiple handlers and formatters
+    - Logging to multiple destinations
+    - Custom handling of levels
+    - Dealing with handlers that block
+    - Sending and receiving logging events across a network
+    - Running a logging socket listener in production
+    - Adding contextual information to your logging output
+Python 3 Documentation | https://docs.python.org/3/howto/logging.html | 28 passage
+    - Basic Logging Tutorial
+    - When to use logging
+    - A simple example
+    - Logging to a file
+    - Logging variable data
+    - Changing the format of displayed messages
+    - Next Steps
+    - Advanced Logging Tutorial
+Python 3 Documentation | https://docs.python.org/3/howto/mro.html | 14 passage
+    - The beginning
+    - The C3 Method Resolution Order
+    - Bad Method Resolution Orders
+    - The end
+Python 3 Documentation | https://docs.python.org/3/howto/perf_profiling.html | 6 passage
+    - Python support for the perf map compatible profilers
+    - Using the samply profiler
+    - How to enable perf profiling support
+    - How to obtain the best results
+    - How to work without frame pointers
+Python 3 Documentation | https://docs.python.org/3/howto/pyporting.html | 1 passage
+    - How to port Python 2 Code to Python 3
+Python 3 Documentation | https://docs.python.org/3/howto/regex.html | 40 passage
+    - Simple patterns
+    - Matching characters
+    - Repeating things
+    - Using regular expressions
+    - Compiling regular expressions
+    - The backslash plague
+    - Performing matches
+    - Module-level functions
+Python 3 Documentation | https://docs.python.org/3/howto/remote_debugging.html | 20 passage
+    - Permission requirements
+    - Locating the PyRuntime structure
+    - Reading _Py_DebugOffsets
+    - Locating the interpreter and thread state
+    - Writing control information
+    - Security and threat model
+    - When to use PYTHON_DISABLE_REMOTE_DEBUG
+Python 3 Documentation | https://docs.python.org/3/howto/sockets.html | 21 passage
+    - Sockets
+    - History
+    - Creating a Socket
+    - IPC
+    - Using a Socket
+    - Binary Data
+    - Disconnecting
+    - When Sockets Die
+Python 3 Documentation | https://docs.python.org/3/howto/sorting.html | 10 passage
+    - Sorting Techniques
+    - Sorting Basics
+    - Key Functions
+    - Operator Module Functions and Partial Function Evaluation
+    - Sort Stability and Complex Sorts
+    - Decorate-Sort-Undecorate
+    - Comparison Functions
+    - Strategies For Unorderable Types and Values
+Python 3 Documentation | https://docs.python.org/3/howto/unicode.html | 28 passage
+    - Definitions
+    - Encodings
+    - References
+    - The String Type
+    - Converting to Bytes
+    - Unicode Literals in Python Source Code
+    - Unicode Properties
+    - Comparing Strings
+Python 3 Documentation | https://docs.python.org/3/howto/urllib2.html | 17 passage
+    - Fetching URLs
+    - Data
+    - Headers
+    - URLError
+    - HTTPError
+    - Error Codes
+    - info and geturl
+    - Openers and Handlers
+Python 3 Documentation | https://docs.python.org/3/tutorial/appendix.html | 4 passage
+    - Error Handling
+    - Executable Python Scripts
+    - The Customization Modules
+Python 3 Documentation | https://docs.python.org/3/tutorial/appetite.html | 5 passage
+    - Whetting Your Appetite
+Python 3 Documentation | https://docs.python.org/3/tutorial/classes.html | 30 passage
+    - Classes
+    - A Word About Names and Objects
+    - Python Scopes and Namespaces
+    - Scopes and Namespaces Example
+    - Class Definition Syntax
+    - Instance Objects
+    - Method Objects
+    - Random Remarks
+Python 3 Documentation | https://docs.python.org/3/tutorial/controlflow.html | 24 passage
+    - :keyword:!if Statements
+    - :keyword:!for Statements
+    - The :func:range Function
+    - :keyword:!else Clauses on Loops
+    - :keyword:!pass Statements
+    - :keyword:!match Statements
+    - Defining Functions
+    - Default Argument Values
+Python 3 Documentation | https://docs.python.org/3/tutorial/datastructures.html | 19 passage
+    - More on Lists
+    - Using Lists as Stacks
+    - Using Lists as Queues
+    - List Comprehensions
+    - Unpacking in Lists and List Comprehensions
+    - The :keyword:!del statement
+    - Tuples and Sequences
+    - Sets
+Python 3 Documentation | https://docs.python.org/3/tutorial/errors.html | 15 passage
+    - Syntax Errors
+    - Exceptions
+    - Handling Exceptions
+    - Raising Exceptions
+    - User-defined Exceptions
+    - Defining Clean-up Actions
+    - Predefined Clean-up Actions
+    - Raising and Handling Multiple Unrelated Exceptions
+Python 3 Documentation | https://docs.python.org/3/tutorial/floatingpoint.html | 9 passage
+    - Floating-Point Arithmetic: Issues and Limitations
+    - Representation Error
+Python 3 Documentation | https://docs.python.org/3/tutorial/index.html | 3 passage
+    - The Python Tutorial
+Python 3 Documentation | https://docs.python.org/3/tutorial/inputoutput.html | 14 passage
+    - Fancier output formatting
+    - Formatted string literals
+    - The string format() method
+    - Manual string formatting
+    - Old string formatting
+    - Reading and writing files
+    - Methods of file objects
+    - Saving structured data with :mod:json
+Python 3 Documentation | https://docs.python.org/3/tutorial/interactive.html | 2 passage
+    - Interactive Input Editing and History Substitution
+    - Alternatives to the Interactive Interpreter
+Python 3 Documentation | https://docs.python.org/3/tutorial/interpreter.html | 5 passage
+    - Invoking the Interpreter
+    - Argument Passing
+    - Source Code Encoding
+Python 3 Documentation | https://docs.python.org/3/tutorial/introduction.html | 9 passage
+    - Numbers
+    - Text
+    - Lists
+    - First Steps Towards Programming
+Python 3 Documentation | https://docs.python.org/3/tutorial/modules.html | 17 passage
+    - Modules
+    - More on Modules
+    - The Module Search Path
+    - "Compiled" Python files
+    - Standard Modules
+    - Packages
+    - Importing \* From a Package
+    - Intra-package References
+Python 3 Documentation | https://docs.python.org/3/tutorial/stdlib.html | 6 passage
+    - Command-line arguments
+    - Dates and times
+    - Performance measurement
+    - Quality control
+    - Batteries included
+Python 3 Documentation | https://docs.python.org/3/tutorial/stdlib2.html | 7 passage
+    - Templating
+    - Working with binary data record layouts
+    - Multi-threading
+    - Logging
+    - Weak references
+    - Tools for working with lists
+    - Decimal floating-point arithmetic
+Python 3 Documentation | https://docs.python.org/3/tutorial/venv.html | 4 passage
+    - Creating Virtual Environments
+    - Managing Packages with pip
+Python 3 Documentation | https://docs.python.org/3/tutorial/whatnow.html | 2 passage
+    - What Now?

@@ -1,0 +1,25 @@
+N: How do I undo my last commit in Git?
+N: How do I create a new branch and switch to it?
+N: How do I resolve a merge conflict?
+N: What is the difference between git merge and git rebase?
+N: How do I create a pull request on GitHub?
+N: How do I make Git ignore certain files?
+N: How can I see the history of changes to a file?
+N: How do I set up SSH keys to connect to GitHub?
+N: How do I tag a release in Git?
+N: How do I temporarily save my uncommitted changes without committing them?
+K: git stash
+K: git cherry-pick
+K: GitHub Actions workflow
+K: gitignore patterns
+K: git reset hard soft
+K: branch protection rules
+K: git submodules
+K: forking a repository
+P: I committed a file with a password in it, how do I remove it from the history?
+P: How can I bring one single commit from another branch into mine?
+P: How do I let other people suggest changes to my project without giving them write access?
+P: How do I run tests automatically every time I push code?
+P: What is the way to find which commit introduced a bug?
+P: How can I change the message of a commit I already made?
+P: How do I download a repository to my computer and keep it updated?

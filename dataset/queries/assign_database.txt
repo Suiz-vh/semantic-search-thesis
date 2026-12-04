@@ -1,0 +1,50 @@
+ 1. [K] topik: ON CONFLICT Clause
+    halaman: https://www.postgresql.org/docs/current/sql-insert.html
+ 2. [P] topik: Memory Management
+    halaman: https://www.postgresql.org/docs/current/spi.html
+ 3. [P] topik: Benchmarking Options
+    halaman: https://www.postgresql.org/docs/current/pgbench.html
+ 4. [P] topik: Composite-Type Arguments
+    halaman: https://www.postgresql.org/docs/current/xfunc.html
+ 5. [K] topik: Updating a View
+    halaman: https://www.postgresql.org/docs/current/rules.html
+ 6. [K] topik: Basic API Structure for Indexes
+    halaman: https://www.postgresql.org/docs/current/indexam.html
+ 7. [N] topik: Comparison of Different Solutions
+    halaman: https://www.postgresql.org/docs/current/high-availability.html
+ 8. [P] topik: Collation Expressions
+    halaman: https://www.postgresql.org/docs/current/sql-syntax.html
+ 9. [P] topik: Prepare for standby server upgrades
+    halaman: https://www.postgresql.org/docs/current/pgupgrade.html
+10. [N] topik: Assembling Error Messages
+    halaman: https://www.postgresql.org/docs/current/source.html
+11. [K] topik: System Catalog Declarations and Initial Contents
+    halaman: https://www.postgresql.org/docs/current/bki.html
+12. [N] topik: Build Process Details
+    halaman: https://www.postgresql.org/docs/current/installation.html
+13. [N] topik: Extension Updates
+    halaman: https://www.postgresql.org/docs/current/extend.html
+14. [K] topik: The pg_hba.conf File
+    halaman: https://www.postgresql.org/docs/current/client-authentication.html
+15. [N] topik: Restoring the Dump
+    halaman: https://www.postgresql.org/docs/current/backup.html
+16. [K] topik: Disk Full Failure
+    halaman: https://www.postgresql.org/docs/current/monitoring.html
+17. [K] topik: Cost Estimation Options
+    halaman: https://www.postgresql.org/docs/current/postgres-fdw.html
+18. [K] topik: How It Works
+    halaman: https://www.postgresql.org/docs/current/pgplanadvice.html
+19. [N] topik: The Path of a Query
+    halaman: https://www.postgresql.org/docs/current/overview.html
+20. [P] topik: EXPLAIN Basics
+    halaman: https://www.postgresql.org/docs/current/performance-tips.html
+21. [N] topik: WAL Internals
+    halaman: https://www.postgresql.org/docs/current/wal.html
+22. [N] topik: Type Resolution for UNION, CASE, and Related Constructs
+    halaman: https://www.postgresql.org/docs/current/typeconv.html
+23. [P] topik: Lock Management
+    halaman: https://www.postgresql.org/docs/current/runtime-config.html
+24. [N] topik: Using amcheck Effectively
+    halaman: https://www.postgresql.org/docs/current/amcheck.html
+25. [N] topik: Steps to Upgrade a Two-node Circular Logical Replication Cluster
+    halaman: https://www.postgresql.org/docs/current/logical-replication.html

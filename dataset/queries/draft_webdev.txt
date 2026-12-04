@@ -1,0 +1,25 @@
+N: How do I select an element in the DOM with JavaScript?
+N: What is the difference between let, const and var?
+N: How do I make a web page layout responsive?
+N: What is the difference between a child selector and a descendant selector in CSS?
+N: How do I center an element with CSS flexbox?
+N: How can I add an event listener to a button?
+N: What do the HTTP status codes mean?
+N: How do I validate a form before it is submitted?
+N: How does the CSS box model work?
+N: How do I use promises and async await in JavaScript?
+K: CSS grid template columns
+K: cross-origin resource sharing CORS
+K: localStorage sessionStorage
+K: semantic HTML elements
+K: JavaScript closures
+K: CSS specificity
+K: media queries breakpoints
+K: service workers caching
+P: How can I make text change color when the mouse is over it?
+P: My script runs before the page finishes loading and cannot find the element
+P: How do I keep data in the browser after the user closes the tab?
+P: What is the way to run code only after a slow operation finishes?
+P: How do I make an image shrink on small screens?
+P: How can I tell the browser which language and character set my page uses?
+P: How do I stop my page from being displayed inside another website's frame?

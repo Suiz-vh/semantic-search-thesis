@@ -1,0 +1,50 @@
+ 1. [K] topik: Sockets and Layers
+    halaman: https://docs.python.org/3/howto/urllib2.html
+ 2. [P] topik: First Steps Towards Programming
+    halaman: https://docs.python.org/3/tutorial/introduction.html
+ 3. [P] topik: Method Objects
+    halaman: https://docs.python.org/3/tutorial/classes.html
+ 4. [P] topik: Weak references
+    halaman: https://docs.python.org/3/tutorial/stdlib2.html
+ 5. [P] topik: Defining Clean-up Actions
+    halaman: https://docs.python.org/3/tutorial/errors.html
+ 6. [K] topik: Enum HOWTO
+    halaman: https://docs.python.org/3/howto/enum.html
+ 7. [N] topik: Managed attributes
+    halaman: https://docs.python.org/3/howto/descriptor.html
+ 8. [P] topik: Positional-Only Parameters
+    halaman: https://docs.python.org/3/tutorial/controlflow.html
+ 9. [P] topik: Logging to a file
+    halaman: https://docs.python.org/3/howto/logging.html
+10. [N] topik: Speaking logging messages
+    halaman: https://docs.python.org/3/howto/logging-cookbook.html
+11. [K] topik: Creating a Socket
+    halaman: https://docs.python.org/3/howto/sockets.html
+12. [N] topik: How can I embed Python into a Windows application?
+    halaman: https://docs.python.org/3/faq/windows.html
+13. [N] topik: How do I delete a file? (And other file questions...)
+    halaman: https://docs.python.org/3/faq/library.html
+14. [K] topik: Identifying free-threaded Python
+    halaman: https://docs.python.org/3/howto/free-threading-python.html
+15. [N] topik: The basics
+    halaman: https://docs.python.org/3/howto/argparse.html
+16. [K] topik: Is there a source code-level debugger with breakpoints and single-stepping?
+    halaman: https://docs.python.org/3/faq/programming.html
+17. [K] topik: How do I get documentation on Python?
+    halaman: https://docs.python.org/3/faq/general.html
+18. [K] topik: IP Host Addresses
+    halaman: https://docs.python.org/3/howto/ipaddress.html
+19. [N] topik: More on Lists
+    halaman: https://docs.python.org/3/tutorial/datastructures.html
+20. [N] topik: How do I call an object's method from C?
+    halaman: https://docs.python.org/3/faq/extending.html
+21. [N] topik: Representation Error
+    halaman: https://docs.python.org/3/tutorial/floatingpoint.html
+22. [P] topik: Quality control
+    halaman: https://docs.python.org/3/tutorial/stdlib.html
+23. [N] topik: Reading and Writing Unicode Data
+    halaman: https://docs.python.org/3/howto/unicode.html
+24. [N] topik: Why are Python strings immutable?
+    halaman: https://docs.python.org/3/faq/design.html
+25. [K] topik: How Critical Sections Work
+    halaman: https://docs.python.org/3/howto/free-threading-extensions.html
