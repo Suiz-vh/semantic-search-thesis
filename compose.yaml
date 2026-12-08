@@ -7,7 +7,7 @@ services:
     environment:
       POSTGRES_DB: semantic_search
       POSTGRES_USER: semantic_user
-      POSTGRES_PASSWORD: semantic_pass
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
 
     ports:
       - "5434:5432"

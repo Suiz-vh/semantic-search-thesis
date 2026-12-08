@@ -1,4 +1,4 @@
-"""Masukkan korpus primer + embedding ke PostgreSQL (tabel baru primary_documents)."""
+import os
 import json
 import random
 
@@ -11,7 +11,7 @@ DB_CONFIG = {
     "port": 5434,
     "dbname": "semantic_search",
     "user": "semantic_user",
-    "password": "semantic_pass",
+    "password": os.environ["PGPASSWORD"],
 }
 
 CORPUS = "dataset/processed/corpus.jsonl"

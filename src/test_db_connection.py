@@ -1,3 +1,4 @@
+import os
 
 import psycopg
 from pgvector.psycopg import register_vector
@@ -8,7 +9,7 @@ DB_CONFIG = {
     "port": 5434,
     "dbname": "semantic_search",
     "user": "semantic_user",
-    "password": "semantic_pass"
+    "password": os.environ["PGPASSWORD"]
 }
 
 try:

@@ -1,4 +1,4 @@
-
+import os
 import json
 import numpy as np
 import psycopg
@@ -9,7 +9,7 @@ DB_CONFIG = {
     "port": 5434,
     "dbname": "semantic_search",
     "user": "semantic_user",
-    "password": "semantic_pass"
+    "password": os.environ["PGPASSWORD"]
 }
 
 QUERY_EMBEDDING_PATH = "embeddings/quora_sample_queries.npy"

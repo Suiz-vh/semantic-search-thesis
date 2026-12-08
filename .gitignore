@@ -3,3 +3,5 @@ dataset/raw/
 __pycache__/
 datasets/
 embeddings/
+.env
+compose.yaml.bak
